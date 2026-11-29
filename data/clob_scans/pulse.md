@@ -1,43 +1,41 @@
-# CLOB pulse — 2026-11-28T22:04:31Z
+# CLOB pulse — 2026-11-29T04:52:00Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 217  near-zero: 33
+- Scored: 250  competed: 242  near-zero: 8
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 13.8368%/day (gross)
+- Top-20 competed avg yield: 13.3678%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 26.75 | 133.77 | 140 | 629 | Will Miloš Pavlović (former dean of FDU) be the next Pri |
-| 2 | 25.46 | 127.31 | 157 | 318 | Democratic 2028 presidential odds 66-68% on December 4? |
-| 3 | 20.86 | 104.28 | 114 | 100 | Democratic 2028 presidential odds 64-66% on December 4? |
-| 4 | 20.18 | 100.92 | 228 | 525 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
-| 5 | 16.18 | 80.89 | 100 | 62 | Will Jensen Huang say "Gigawatt" during his Senate heari |
-| 6 | 15.81 | 79.04 | 100 | 72 | Will Jensen Huang say "Congress" 5+ times during his Sen |
-| 7 | 15.49 | 77.43 | 100 | 76 | Will Jensen Huang say "Secretary of Commerce" during his |
-| 8 | 14.36 | 71.81 | 100 | 102 | Will Jensen Huang say "Xi" or "Jinping" during his Senat |
-| 9 | 14.30 | 71.49 | 100 | 104 | Will Jensen Huang say "Trump" 5+ times during his Senate |
-| 10 | 13.77 | 68.85 | 100 | 118 | Will Jensen Huang say "Blackwell" during his Senate hear |
+| 1 | 20.94 | 104.72 | 220 | 304 | Will P versus NP be the next Millennium Prize Problem so |
+| 2 | 20.90 | 104.48 | 131 | 393 | Will the US Section 232 tariff rate on Canadian primary  |
+| 3 | 20.51 | 102.56 | 140 | 310 | Will the Yang-Mills existence and mass gap problem be th |
+| 4 | 17.81 | 89.05 | 100 | 369 | Will Meta (META) get a credit rating downgrade before 20 |
+| 5 | 17.06 | 85.29 | 100 | 393 | Will Jensen Huang say "H200" during his Senate hearing? |
+| 6 | 16.27 | 81.37 | 100 | 123 | Will Obama say "Let Me Be Clear" during his Democracy Fo |
+| 7 | 14.02 | 70.12 | 100 | 193 | Will Trump say "Dictator" during his Reagan National Def |
+| 8 | 13.91 | 69.53 | 91 | 186 | Will the Bank of England make no change to the Bank Rate |
+| 9 | 13.75 | 68.77 | 100 | 141 | Will Obama say "Affordability" during his Democracy Foru |
+| 10 | 12.21 | 61.06 | 125 | 244 | Will the Hodge Conjecture be the next Millennium Prize P |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 56.31 | 281.54 | Next Israeli government formed by December 6, 2026? |
-| 2 | 36.60 | 183.00 | Will Aaron Rodgers not sign with a team by January 11, 2 |
-| 3 | 25.20 | 126.00 | Will MrBeast's next video get between 90 and 100 million |
-| 4 | 20.00 | 100.00 | Will Meta (META) get a credit rating downgrade before 20 |
-| 5 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
-| 6 | 20.00 | 100.00 | Will Applied Digital (APLD) get a credit rating downgrad |
-| 7 | 20.00 | 100.00 | Any Swedish party leader announced resignation or remova |
-| 8 | 20.00 | 100.00 | Will Trump say "Dictator" during his Reagan National Def |
-| 9 | 20.00 | 100.00 | Will Trump say "Communist" during his Reagan National De |
-| 10 | 20.00 | 100.00 | Will Trump say "Xi" or "China" 5+ times during his Reaga |
+| 1 | 23.40 | 117.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 2 | 20.00 | 100.00 | Will Trump say "Tomahawk" during his Reagan National Def |
+| 3 | 16.60 | 83.00 | Will "Rockin' Around The Christmas Tree - Brenda Lee" be |
+| 4 | 16.00 | 80.00 | Will CoreWeave or any subsidiary default before 2028? |
+| 5 | 15.80 | 79.00 | Will Yair Golan be the next Israeli Minister of National |
+| 6 | 15.40 | 77.00 | Will MrBeast's next video get at least 110 million views |
+| 7 | 12.40 | 62.00 | Will MrBeast's next video get between 90 and 100 million |
+| 8 | 12.40 | 62.00 | Will "Last Christmas - Wham!" be the #2 song this week? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-11-28T22:04:31Z`
+- ts: `2026-11-29T04:52:00Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a

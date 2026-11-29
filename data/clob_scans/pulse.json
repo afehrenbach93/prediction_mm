@@ -1,215 +1,195 @@
 {
-  "ts": "2026-11-28T22:04:31Z",
+  "ts": "2026-11-29T04:52:00Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
   "scored_markets": 250,
-  "competed": 217,
-  "near_zero": 33,
+  "competed": 242,
+  "near_zero": 8,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 13.8368,
+  "top20_competed_avg_yield_pct": 13.3678,
   "top10_competed": [
     {
-      "question": "Will Milo\u0161 Pavlovi\u0107 (former dean of FDU) be the next Prime Minister of Serbia?",
-      "slug": "will-milos-pavlovic-former-dean-of-fdu-be-the-next-prime-minister-of-serbia",
+      "question": "Will P versus NP be the next Millennium Prize Problem solved by AI?",
+      "slug": "will-p-versus-np-be-the-next-millennium-prize-problem-solved-by-ai",
+      "daily_rate": 220.0,
+      "qual_notional": 304.29,
+      "est_daily": 104.7154,
+      "yield_pct": 20.9431,
+      "mid": "0.134",
+      "near_zero": false
+    },
+    {
+      "question": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on D",
+      "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50",
+      "daily_rate": 131.0,
+      "qual_notional": 392.7,
+      "est_daily": 104.4768,
+      "yield_pct": 20.8954,
+      "mid": "0.595",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Yang-Mills existence and mass gap problem be the next Millennium Prize ",
+      "slug": "will-yang-mills-be-the-next-millennium-prize-problem-solved-by-ai",
       "daily_rate": 140.0,
-      "qual_notional": 628.74,
-      "est_daily": 133.7724,
-      "yield_pct": 26.7545,
-      "mid": "0.19",
+      "qual_notional": 309.69,
+      "est_daily": 102.56,
+      "yield_pct": 20.512,
+      "mid": "0.101",
       "near_zero": false
-    },
-    {
-      "question": "Democratic 2028 presidential odds 66-68% on December 4?",
-      "slug": "democratic-2028-presidential-odds-66-68-on-december-4",
-      "daily_rate": 157.0,
-      "qual_notional": 317.65,
-      "est_daily": 127.3065,
-      "yield_pct": 25.4613,
-      "mid": "0.615",
-      "near_zero": false
-    },
-    {
-      "question": "Democratic 2028 presidential odds 64-66% on December 4?",
-      "slug": "democratic-2028-presidential-odds-64-66-on-december-4",
-      "daily_rate": 114.0,
-      "qual_notional": 100.3,
-      "est_daily": 104.2777,
-      "yield_pct": 20.8555,
-      "mid": "0.295",
-      "near_zero": false
-    },
-    {
-      "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
-      "slug": "will-dejan-soskic-be-the-next-prime-minister-of-serbia",
-      "daily_rate": 228.0,
-      "qual_notional": 524.52,
-      "est_daily": 100.9216,
-      "yield_pct": 20.1843,
-      "mid": "0.3745",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Gigawatt\" during his Senate hearing?",
-      "slug": "will-jensen-huang-say-gigawatt-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 61.6,
-      "est_daily": 80.8934,
-      "yield_pct": 16.1787,
-      "mid": "0.22",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Congress\" 5+ times during his Senate hearing?",
-      "slug": "will-jensen-huang-say-congress-5-times-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 72.0,
-      "est_daily": 79.0411,
-      "yield_pct": 15.8082,
-      "mid": "0.18",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Secretary of Commerce\" during his Senate hearing?",
-      "slug": "will-jensen-huang-say-secretary-of-commerce-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 76.0,
-      "est_daily": 77.4348,
-      "yield_pct": 15.487,
-      "mid": "0.38",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Xi\" or \"Jinping\" during his Senate hearing?",
-      "slug": "will-jensen-huang-say-xi-or-jinping-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 102.4,
-      "est_daily": 71.8064,
-      "yield_pct": 14.3613,
-      "mid": "0.32",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Trump\" 5+ times during his Senate hearing?",
-      "slug": "will-jensen-huang-say-trump-5-times-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 104.0,
-      "est_daily": 71.4914,
-      "yield_pct": 14.2983,
-      "mid": "0.52",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Blackwell\" during his Senate hearing?",
-      "slug": "will-jensen-huang-say-blackwell-during-his-senate-hearing",
-      "daily_rate": 100.0,
-      "qual_notional": 118.0,
-      "est_daily": 68.8492,
-      "yield_pct": 13.7698,
-      "mid": "0.59",
-      "near_zero": false
-    }
-  ],
-  "top10_near_zero": [
-    {
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "slug": "next-israeli-government-formed-by-december-6-2026",
-      "daily_rate": 300.0,
-      "qual_notional": 49.54,
-      "est_daily": 281.5368,
-      "yield_pct": 56.3074,
-      "mid": "0.415",
-      "near_zero": true
-    },
-    {
-      "question": "Will Aaron Rodgers not sign with a team by January 11, 2027?",
-      "slug": "will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
-      "daily_rate": 183.0,
-      "qual_notional": 0.0,
-      "est_daily": 183.0,
-      "yield_pct": 36.6,
-      "mid": "0.505",
-      "near_zero": true
-    },
-    {
-      "question": "Will MrBeast's next video get between 90 and 100 million views on week 1?",
-      "slug": "will-mrbeasts-next-video-get-90-100m-views-on-week-1-20261125",
-      "daily_rate": 126.0,
-      "qual_notional": 0.0,
-      "est_daily": 126.0,
-      "yield_pct": 25.2,
-      "mid": "0.475",
-      "near_zero": true
     },
     {
       "question": "Will Meta (META) get a credit rating downgrade before 2028?",
       "slug": "will-meta-get-a-credit-rating-downgrade-before-2028",
       "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.22",
-      "near_zero": true
+      "qual_notional": 369.15,
+      "est_daily": 89.0478,
+      "yield_pct": 17.8096,
+      "mid": "0.475",
+      "near_zero": false
     },
     {
-      "question": "Will SoftBank Group get a credit rating downgrade before 2028?",
-      "slug": "will-softbank-group-get-a-credit-rating-downgrade-before-2028",
+      "question": "Will Jensen Huang say \"H200\" during his Senate hearing?",
+      "slug": "will-jensen-huang-say-h200-during-his-senate-hearing",
       "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.66",
-      "near_zero": true
+      "qual_notional": 393.0,
+      "est_daily": 85.2938,
+      "yield_pct": 17.0588,
+      "mid": "0.79",
+      "near_zero": false
     },
     {
-      "question": "Will Applied Digital (APLD) get a credit rating downgrade before 2028?",
-      "slug": "will-applied-digital-get-a-credit-rating-downgrade-before-2028",
+      "question": "Will Obama say \"Let Me Be Clear\" during his Democracy Forum keynote?",
+      "slug": "will-obama-say-let-me-be-clear-during-his-democracy-forum-keynote",
       "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.565",
-      "near_zero": true
-    },
-    {
-      "question": "Any Swedish party leader announced resignation or removal by June 30, 2027?",
-      "slug": "any-swedish-party-leader-announced-resignation-or-removal-by-june-30-2027",
-      "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.72",
-      "near_zero": true
+      "qual_notional": 123.08,
+      "est_daily": 81.3706,
+      "yield_pct": 16.2741,
+      "mid": "0.275",
+      "near_zero": false
     },
     {
       "question": "Will Trump say \"Dictator\" during his Reagan National Defense Forum keynote?",
       "slug": "will-trump-say-dictator-during-his-reagan-national-defense-forum-keynote",
       "daily_rate": 100.0,
+      "qual_notional": 192.98,
+      "est_daily": 70.1218,
+      "yield_pct": 14.0244,
+      "mid": "0.595",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Bank of England make no change to the Bank Rate at the March meeting?",
+      "slug": "will-the-bank-of-england-make-no-change-to-the-bank-rate-at-the-march-2027-meeting",
+      "daily_rate": 91.0,
+      "qual_notional": 186.06,
+      "est_daily": 69.5256,
+      "yield_pct": 13.9051,
+      "mid": "0.42",
+      "near_zero": false
+    },
+    {
+      "question": "Will Obama say \"Affordability\" during his Democracy Forum keynote?",
+      "slug": "will-obama-say-affordability-during-his-democracy-forum-keynote",
+      "daily_rate": 100.0,
+      "qual_notional": 141.34,
+      "est_daily": 68.7711,
+      "yield_pct": 13.7542,
+      "mid": "0.285",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Hodge Conjecture be the next Millennium Prize Problem solved by AI?",
+      "slug": "will-the-hodge-conjecture-be-the-next-millennium-prize-problem-solved-by-ai",
+      "daily_rate": 125.0,
+      "qual_notional": 244.31,
+      "est_daily": 61.0631,
+      "yield_pct": 12.2126,
+      "mid": "0.1285",
+      "near_zero": false
+    }
+  ],
+  "top10_near_zero": [
+    {
+      "question": "Will MrBeast's next video get between 100 and 110 million views on week 1?",
+      "slug": "will-mrbeasts-next-video-get-100-110m-views-on-week-1-20261125",
+      "daily_rate": 117.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.5",
+      "est_daily": 117.0,
+      "yield_pct": 23.4,
+      "mid": "0.375",
       "near_zero": true
     },
     {
-      "question": "Will Trump say \"Communist\" during his Reagan National Defense Forum keynote?",
-      "slug": "will-trump-say-communist-during-his-reagan-national-defense-forum-keynote",
+      "question": "Will Trump say \"Tomahawk\" during his Reagan National Defense Forum keynote?",
+      "slug": "will-trump-say-tomahawk-during-his-reagan-national-defense-forum-keynote",
       "daily_rate": 100.0,
       "qual_notional": 0.0,
       "est_daily": 100.0,
       "yield_pct": 20.0,
-      "mid": "0.5",
+      "mid": "0.355",
       "near_zero": true
     },
     {
-      "question": "Will Trump say \"Xi\" or \"China\" 5+ times during his Reagan National Defense Forum",
-      "slug": "will-trump-say-xi-or-china-5-times-during-his-reagan-national-defense-forum-keynote",
-      "daily_rate": 100.0,
+      "question": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this wee",
+      "slug": "will-rockin-around-the-christmas-tree-brenda-lee-be-the-1-us-song-this-week-20261204",
+      "daily_rate": 83.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.5",
+      "est_daily": 83.0,
+      "yield_pct": 16.6,
+      "mid": "0.79",
+      "near_zero": true
+    },
+    {
+      "question": "Will CoreWeave or any subsidiary default before 2028?",
+      "slug": "will-coreweave-or-any-subsidiary-default-before-2028",
+      "daily_rate": 80.0,
+      "qual_notional": 0.0,
+      "est_daily": 80.0,
+      "yield_pct": 16.0,
+      "mid": "0.505",
+      "near_zero": true
+    },
+    {
+      "question": "Will Yair Golan be the next Israeli Minister of National Security?",
+      "slug": "will-yair-golan-be-the-next-israeli-minister-of-national-security",
+      "daily_rate": 79.0,
+      "qual_notional": 0.0,
+      "est_daily": 79.0,
+      "yield_pct": 15.8,
+      "mid": "0.6705",
+      "near_zero": true
+    },
+    {
+      "question": "Will MrBeast's next video get at least 110 million views on week 1?",
+      "slug": "will-mrbeasts-next-video-get-110m-views-on-week-1-20261125",
+      "daily_rate": 77.0,
+      "qual_notional": 0.0,
+      "est_daily": 77.0,
+      "yield_pct": 15.4,
+      "mid": "0.3",
+      "near_zero": true
+    },
+    {
+      "question": "Will MrBeast's next video get between 90 and 100 million views on week 1?",
+      "slug": "will-mrbeasts-next-video-get-90-100m-views-on-week-1-20261125",
+      "daily_rate": 62.0,
+      "qual_notional": 0.0,
+      "est_daily": 62.0,
+      "yield_pct": 12.4,
+      "mid": "0.215",
+      "near_zero": true
+    },
+    {
+      "question": "Will \"Last Christmas - Wham!\" be the #2 song this week?",
+      "slug": "will-last-christmas-wham-be-the-2-song-this-week",
+      "daily_rate": 62.0,
+      "qual_notional": 0.0,
+      "est_daily": 62.0,
+      "yield_pct": 12.4,
+      "mid": "0.715",
       "near_zero": true
     }
   ],
@@ -219,7 +199,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-11-28.csv"
+      "2026-11-29.csv"
     ]
   }
 }
