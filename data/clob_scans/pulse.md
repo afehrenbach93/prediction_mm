@@ -1,41 +1,36 @@
-# CLOB pulse — 2026-11-29T04:52:00Z
+# CLOB pulse — 2026-11-29T22:05:07Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 242  near-zero: 8
+- Scored: 250  competed: 247  near-zero: 3
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 13.3678%/day (gross)
+- Top-20 competed avg yield: 11.0379%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 20.94 | 104.72 | 220 | 304 | Will P versus NP be the next Millennium Prize Problem so |
-| 2 | 20.90 | 104.48 | 131 | 393 | Will the US Section 232 tariff rate on Canadian primary  |
-| 3 | 20.51 | 102.56 | 140 | 310 | Will the Yang-Mills existence and mass gap problem be th |
-| 4 | 17.81 | 89.05 | 100 | 369 | Will Meta (META) get a credit rating downgrade before 20 |
-| 5 | 17.06 | 85.29 | 100 | 393 | Will Jensen Huang say "H200" during his Senate hearing? |
-| 6 | 16.27 | 81.37 | 100 | 123 | Will Obama say "Let Me Be Clear" during his Democracy Fo |
-| 7 | 14.02 | 70.12 | 100 | 193 | Will Trump say "Dictator" during his Reagan National Def |
-| 8 | 13.91 | 69.53 | 91 | 186 | Will the Bank of England make no change to the Bank Rate |
-| 9 | 13.75 | 68.77 | 100 | 141 | Will Obama say "Affordability" during his Democracy Foru |
-| 10 | 12.21 | 61.06 | 125 | 244 | Will the Hodge Conjecture be the next Millennium Prize P |
+| 1 | 31.61 | 158.07 | 250 | 1496 | Next Israeli government formed by December 31, 2026? |
+| 2 | 23.35 | 116.76 | 300 | 889 | Next Israeli government formed by December 6, 2026? |
+| 3 | 18.21 | 91.07 | 200 | 796 | AI bubble burst in 2026? |
+| 4 | 17.52 | 87.62 | 250 | 1185 | Next Israeli government formed by December 15, 2026? |
+| 5 | 15.87 | 79.35 | 80 | 140 | Will CoreWeave or any subsidiary default before 2028? |
+| 6 | 9.62 | 48.09 | 85 | 334 | Will OpenAI announce another Millennium Prize solution b |
+| 7 | 9.07 | 45.37 | 500 | 6710 | Will Jensen Huang's resignation or removal be announced  |
+| 8 | 8.60 | 43.00 | 100 | 1265 | Will Meta (META) get a credit rating downgrade before 20 |
+| 9 | 8.25 | 41.23 | 50 | 108 | Pedro Sánchez out as PM of Spain by December 31, 2026? |
+| 10 | 8.17 | 40.87 | 50 | 309 | Pete Hegseth out as Secretary of Defense by December 31? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 23.40 | 117.00 | Will MrBeast's next video get between 100 and 110 millio |
-| 2 | 20.00 | 100.00 | Will Trump say "Tomahawk" during his Reagan National Def |
-| 3 | 16.60 | 83.00 | Will "Rockin' Around The Christmas Tree - Brenda Lee" be |
-| 4 | 16.00 | 80.00 | Will CoreWeave or any subsidiary default before 2028? |
-| 5 | 15.80 | 79.00 | Will Yair Golan be the next Israeli Minister of National |
-| 6 | 15.40 | 77.00 | Will MrBeast's next video get at least 110 million views |
-| 7 | 12.40 | 62.00 | Will MrBeast's next video get between 90 and 100 million |
-| 8 | 12.40 | 62.00 | Will "Last Christmas - Wham!" be the #2 song this week? |
+| 1 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
+| 2 | 14.60 | 73.00 | Will "Rockin' Around The Christmas Tree - Brenda Lee" be |
+| 3 | 10.00 | 50.00 | Extended FDV above $300M one day after launch? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-11-29T04:52:00Z`
+- ts: `2026-11-29T22:05:07Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
