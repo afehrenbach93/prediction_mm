@@ -1,117 +1,147 @@
 {
-  "ts": "2026-11-29T22:05:07Z",
+  "ts": "2026-11-30T05:27:48Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
   "scored_markets": 250,
-  "competed": 247,
-  "near_zero": 3,
+  "competed": 240,
+  "near_zero": 10,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 11.0379,
+  "top20_competed_avg_yield_pct": 11.631,
   "top10_competed": [
     {
-      "question": "Next Israeli government formed by December 31, 2026?",
-      "slug": "next-israeli-government-formed-by-december-31-2026",
-      "daily_rate": 250.0,
-      "qual_notional": 1496.36,
-      "est_daily": 158.0727,
-      "yield_pct": 31.6145,
-      "mid": "0.76",
+      "question": "Will RSA-2048 be factored by December 31, 2026?",
+      "slug": "will-rsa-2048-be-factored-by-december-31-2026",
+      "daily_rate": 200.0,
+      "qual_notional": 228.74,
+      "est_daily": 169.204,
+      "yield_pct": 33.8408,
+      "mid": "0.1225",
+      "near_zero": false
+    },
+    {
+      "question": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on D",
+      "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50",
+      "daily_rate": 126.0,
+      "qual_notional": 427.5,
+      "est_daily": 105.407,
+      "yield_pct": 21.0814,
+      "mid": "0.405",
       "near_zero": false
     },
     {
       "question": "Next Israeli government formed by December 6, 2026?",
       "slug": "next-israeli-government-formed-by-december-6-2026",
       "daily_rate": 300.0,
-      "qual_notional": 889.17,
-      "est_daily": 116.76,
-      "yield_pct": 23.352,
-      "mid": "0.365",
+      "qual_notional": 1780.34,
+      "est_daily": 94.8718,
+      "yield_pct": 18.9744,
+      "mid": "0.3",
       "near_zero": false
     },
     {
-      "question": "AI bubble burst in 2026?",
-      "slug": "ai-industry-downturn-by-december-31-2026-857",
-      "daily_rate": 200.0,
-      "qual_notional": 795.73,
-      "est_daily": 91.072,
-      "yield_pct": 18.2144,
-      "mid": "0.209",
+      "question": "Will Benjamin Netanyahu be Alternate Prime Minister of Israel by February 28, 20",
+      "slug": "will-benjamin-netanyahu-be-alternate-prime-minister-of-israel-by-february-28-2027",
+      "daily_rate": 100.0,
+      "qual_notional": 109.08,
+      "est_daily": 84.7488,
+      "yield_pct": 16.9498,
+      "mid": "0.18",
+      "near_zero": false
+    },
+    {
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+      "slug": "b300-average-rental-price-in-december-2026-above-11pt00",
+      "daily_rate": 285.0,
+      "qual_notional": 2581.99,
+      "est_daily": 67.8299,
+      "yield_pct": 13.566,
+      "mid": "0.47",
+      "near_zero": false
+    },
+    {
+      "question": "Will Yair Golan be the next Israeli Minister of National Security?",
+      "slug": "will-yair-golan-be-the-next-israeli-minister-of-national-security",
+      "daily_rate": 65.0,
+      "qual_notional": 111.43,
+      "est_daily": 61.4123,
+      "yield_pct": 12.2825,
+      "mid": "0.639",
+      "near_zero": false
+    },
+    {
+      "question": "Next Israeli government formed by December 31, 2026?",
+      "slug": "next-israeli-government-formed-by-december-31-2026",
+      "daily_rate": 250.0,
+      "qual_notional": 3987.75,
+      "est_daily": 55.4992,
+      "yield_pct": 11.0998,
+      "mid": "0.72",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Birch and Swinnerton-Dyer Conjecture be the next Millennium Prize Probl",
+      "slug": "will-birch-and-swinnerton-dyer-be-the-next-millennium-prize-problem-solved-by-ai",
+      "daily_rate": 85.0,
+      "qual_notional": 346.76,
+      "est_daily": 54.081,
+      "yield_pct": 10.8162,
+      "mid": "0.1055",
+      "near_zero": false
+    },
+    {
+      "question": "Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year award for th",
+      "slug": "will-fernando-mendoza-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217962",
+      "daily_rate": 70.0,
+      "qual_notional": 413.96,
+      "est_daily": 51.3645,
+      "yield_pct": 10.2729,
+      "mid": "0.323",
       "near_zero": false
     },
     {
       "question": "Next Israeli government formed by December 15, 2026?",
       "slug": "next-israeli-government-formed-by-december-15-2026",
       "daily_rate": 250.0,
-      "qual_notional": 1185.44,
-      "est_daily": 87.6161,
-      "yield_pct": 17.5232,
+      "qual_notional": 2786.31,
+      "est_daily": 47.33,
+      "yield_pct": 9.466,
       "mid": "0.63",
-      "near_zero": false
-    },
-    {
-      "question": "Will CoreWeave or any subsidiary default before 2028?",
-      "slug": "will-coreweave-or-any-subsidiary-default-before-2028",
-      "daily_rate": 80.0,
-      "qual_notional": 139.74,
-      "est_daily": 79.3522,
-      "yield_pct": 15.8704,
-      "mid": "0.39",
-      "near_zero": false
-    },
-    {
-      "question": "Will OpenAI announce another Millennium Prize solution by December 31, 2026?",
-      "slug": "will-openai-announce-another-millennium-prize-solution-by-december-31-2026",
-      "daily_rate": 85.0,
-      "qual_notional": 334.09,
-      "est_daily": 48.085,
-      "yield_pct": 9.617,
-      "mid": "0.1075",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap ",
-      "slug": "jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-over",
-      "daily_rate": 500.0,
-      "qual_notional": 6710.28,
-      "est_daily": 45.3659,
-      "yield_pct": 9.0732,
-      "mid": "0.31",
-      "near_zero": false
-    },
-    {
-      "question": "Will Meta (META) get a credit rating downgrade before 2028?",
-      "slug": "will-meta-get-a-credit-rating-downgrade-before-2028",
-      "daily_rate": 100.0,
-      "qual_notional": 1264.68,
-      "est_daily": 43.0019,
-      "yield_pct": 8.6004,
-      "mid": "0.475",
-      "near_zero": false
-    },
-    {
-      "question": "Pedro S\u00e1nchez out as PM of Spain by December 31, 2026?",
-      "slug": "pedro-snchez-out-as-pm-of-spain-by-december-31-2026",
-      "daily_rate": 50.0,
-      "qual_notional": 108.45,
-      "est_daily": 41.2331,
-      "yield_pct": 8.2466,
-      "mid": "0.125",
-      "near_zero": false
-    },
-    {
-      "question": "Pete Hegseth out as Secretary of Defense by December 31?",
-      "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-      "daily_rate": 50.0,
-      "qual_notional": 308.68,
-      "est_daily": 40.8679,
-      "yield_pct": 8.1736,
-      "mid": "0.105",
       "near_zero": false
     }
   ],
   "top10_near_zero": [
+    {
+      "question": "Will RSA-2048 be factored by March 31, 2027?",
+      "slug": "will-rsa-2048-be-factored-by-march-31-2027",
+      "daily_rate": 200.0,
+      "qual_notional": 0.0,
+      "est_daily": 200.0,
+      "yield_pct": 40.0,
+      "mid": "0.47",
+      "near_zero": true
+    },
+    {
+      "question": "Will RSA-2048 be factored by December 31, 2027?",
+      "slug": "will-rsa-2048-be-factored-by-december-31-2027",
+      "daily_rate": 200.0,
+      "qual_notional": 0.0,
+      "est_daily": 200.0,
+      "yield_pct": 40.0,
+      "mid": "0.485",
+      "near_zero": true
+    },
+    {
+      "question": "Will CoreWeave (CRWV) get a credit rating downgrade before 2028?",
+      "slug": "will-coreweave-get-a-credit-rating-downgrade-before-2028",
+      "daily_rate": 100.0,
+      "qual_notional": 0.0,
+      "est_daily": 100.0,
+      "yield_pct": 20.0,
+      "mid": "0.195",
+      "near_zero": true
+    },
     {
       "question": "Will SoftBank Group get a credit rating downgrade before 2028?",
       "slug": "will-softbank-group-get-a-credit-rating-downgrade-before-2028",
@@ -119,27 +149,67 @@
       "qual_notional": 0.0,
       "est_daily": 100.0,
       "yield_pct": 20.0,
-      "mid": "0.55",
+      "mid": "0.66",
       "near_zero": true
     },
     {
-      "question": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this wee",
-      "slug": "will-rockin-around-the-christmas-tree-brenda-lee-be-the-1-us-song-this-week-20261204",
-      "daily_rate": 73.0,
+      "question": "Will CoreWeave or any subsidiary default before 2028?",
+      "slug": "will-coreweave-or-any-subsidiary-default-before-2028",
+      "daily_rate": 80.0,
       "qual_notional": 0.0,
-      "est_daily": 73.0,
-      "yield_pct": 14.6,
-      "mid": "0.68",
+      "est_daily": 80.0,
+      "yield_pct": 16.0,
+      "mid": "0.615",
       "near_zero": true
     },
     {
-      "question": "Extended FDV above $300M one day after launch?",
-      "slug": "extended-fdv-above-300m-one-day-after-launch-351-333",
-      "daily_rate": 50.0,
+      "question": "Will IREN or any subsidiary default before 2028?",
+      "slug": "will-iren-or-any-subsidiary-default-before-2028",
+      "daily_rate": 80.0,
       "qual_notional": 0.0,
-      "est_daily": 50.0,
-      "yield_pct": 10.0,
-      "mid": "0.1965",
+      "est_daily": 80.0,
+      "yield_pct": 16.0,
+      "mid": "0.565",
+      "near_zero": true
+    },
+    {
+      "question": "Will Core Scientific or any subsidiary default before 2028?",
+      "slug": "will-core-scientific-or-any-subsidiary-default-before-2028",
+      "daily_rate": 80.0,
+      "qual_notional": 0.0,
+      "est_daily": 80.0,
+      "yield_pct": 16.0,
+      "mid": "0.57",
+      "near_zero": true
+    },
+    {
+      "question": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on D",
+      "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
+      "daily_rate": 71.0,
+      "qual_notional": 0.0,
+      "est_daily": 71.0,
+      "yield_pct": 14.2,
+      "mid": "0.355",
+      "near_zero": true
+    },
+    {
+      "question": "JD Vance Republican nomination odds leader on March 31?",
+      "slug": "jd-vance-republican-nomination-odds-leader-on-march-31",
+      "daily_rate": 70.0,
+      "qual_notional": 0.0,
+      "est_daily": 70.0,
+      "yield_pct": 14.0,
+      "mid": "0.4",
+      "near_zero": true
+    },
+    {
+      "question": "Will no second mandate to form a government be given after the 2026 Israeli elec",
+      "slug": "will-no-second-mandate-to-form-a-government-be-given-after-the-2026-israeli-election-20261105190000000",
+      "daily_rate": 68.0,
+      "qual_notional": 0.0,
+      "est_daily": 68.0,
+      "yield_pct": 13.6,
+      "mid": "0.645",
       "near_zero": true
     }
   ],
@@ -149,7 +219,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-11-29.csv"
+      "2026-11-30.csv"
     ]
   }
 }
