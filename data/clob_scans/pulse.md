@@ -1,39 +1,38 @@
-# CLOB pulse — 2026-12-01T05:37:38Z
+# CLOB pulse — 2026-12-01T13:22:51Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 244  near-zero: 6
+- Scored: 250  competed: 245  near-zero: 5
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 17.9839%/day (gross)
+- Top-20 competed avg yield: 17.5212%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 58.80 | 294.00 | 500 | 809 | US x Iran effective ceasefire continues through December |
-| 2 | 46.54 | 232.69 | 500 | 639 | US x Iran effective ceasefire continues through December |
-| 3 | 28.74 | 143.68 | 200 | 221 | Netanyahu out by December 6, 2026? |
-| 4 | 28.07 | 140.34 | 250 | 363 | US x Iran effective ceasefire continues through December |
-| 5 | 19.05 | 95.24 | 250 | 1004 | Next Israeli government formed by December 15, 2026? |
-| 6 | 17.71 | 88.55 | 300 | 1352 | Next Israeli government formed by December 6, 2026? |
-| 7 | 16.35 | 81.77 | 182 | 1012 | Will TIME’s 2026 Person of the Year fall under Protest / |
-| 8 | 15.43 | 77.16 | 200 | 355 | P vs NP solved by March 31, 2027? |
-| 9 | 15.05 | 75.26 | 500 | 2104 | US x Iran effective ceasefire continues through January  |
-| 10 | 14.41 | 72.06 | 200 | 571 | P vs NP solved by December 31, 2027? |
+| 1 | 52.28 | 261.38 | 300 | 151 | Next Israeli government formed by December 6, 2026? |
+| 2 | 31.52 | 157.61 | 200 | 153 | Netanyahu out by December 6, 2026? |
+| 3 | 28.98 | 144.89 | 250 | 473 | Next Israeli government formed by December 15, 2026? |
+| 4 | 20.41 | 102.05 | 126 | 119 | Will Eurozone GDP growth in Q4 2026 be between 1.2% and  |
+| 5 | 19.20 | 95.98 | 100 | 212 | Will Core Scientific (CORZ) get a credit rating downgrad |
+| 6 | 18.80 | 93.99 | 100 | 123 | Legendre's Conjecture solved by end of 2027? |
+| 7 | 18.57 | 92.85 | 100 | 83 | Hadamard Matrix Conjecture solved by end of 2027? |
+| 8 | 18.48 | 92.41 | 100 | 224 | Will TeraWulf (WULF) get a credit rating downgrade befor |
+| 9 | 13.76 | 68.78 | 125 | 348 | Will Germany GDP growth in Q4 2026 be at least 1.9%? |
+| 10 | 13.63 | 68.15 | 100 | 444 | Strong Goldbach Conjecture solved by end of 2027? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 20.00 | 100.00 | Will Core Scientific (CORZ) get a credit rating downgrad |
+| 1 | 39.00 | 195.00 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
 | 2 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
-| 3 | 20.00 | 100.00 | Vote of confidence in Knesset by December 6, 2026? |
-| 4 | 20.00 | 100.00 | Odd Perfect Number Problem solved by end of 2027? |
-| 5 | 20.00 | 100.00 | Ramsey Number R(5,5) solved by end of 2027? |
-| 6 | 13.00 | 65.00 | Jon Ossoff Democratic nomination odds leader on December |
+| 3 | 19.85 | 99.25 | Vote of confidence in Knesset by December 6, 2026? |
+| 4 | 11.80 | 59.00 | Will "The Hunger Games: Sunrise on the Reaping" 3rd Week |
+| 5 | 11.20 | 56.00 | Will "The Hunger Games: Sunrise on the Reaping" 3rd Week |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-01T05:37:38Z`
+- ts: `2026-12-01T13:22:52Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
