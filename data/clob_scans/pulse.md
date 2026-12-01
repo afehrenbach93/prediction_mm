@@ -1,43 +1,39 @@
-# CLOB pulse — 2026-11-30T05:27:48Z
+# CLOB pulse — 2026-12-01T05:37:38Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 240  near-zero: 10
+- Scored: 250  competed: 244  near-zero: 6
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 11.631%/day (gross)
+- Top-20 competed avg yield: 17.9839%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 33.84 | 169.20 | 200 | 229 | Will RSA-2048 be factored by December 31, 2026? |
-| 2 | 21.08 | 105.41 | 126 | 428 | Will the US Section 232 tariff rate on Canadian primary  |
-| 3 | 18.97 | 94.87 | 300 | 1780 | Next Israeli government formed by December 6, 2026? |
-| 4 | 16.95 | 84.75 | 100 | 109 | Will Benjamin Netanyahu be Alternate Prime Minister of I |
-| 5 | 13.57 | 67.83 | 285 | 2582 | Will the average Ornn B300 rental price in December 2026 |
-| 6 | 12.28 | 61.41 | 65 | 111 | Will Yair Golan be the next Israeli Minister of National |
-| 7 | 11.10 | 55.50 | 250 | 3988 | Next Israeli government formed by December 31, 2026? |
-| 8 | 10.82 | 54.08 | 85 | 347 | Will the Birch and Swinnerton-Dyer Conjecture be the nex |
-| 9 | 10.27 | 51.36 | 70 | 414 | Will Fernando Mendoza win the 2026 NFL Offensive Rookie  |
-| 10 | 9.47 | 47.33 | 250 | 2786 | Next Israeli government formed by December 15, 2026? |
+| 1 | 58.80 | 294.00 | 500 | 809 | US x Iran effective ceasefire continues through December |
+| 2 | 46.54 | 232.69 | 500 | 639 | US x Iran effective ceasefire continues through December |
+| 3 | 28.74 | 143.68 | 200 | 221 | Netanyahu out by December 6, 2026? |
+| 4 | 28.07 | 140.34 | 250 | 363 | US x Iran effective ceasefire continues through December |
+| 5 | 19.05 | 95.24 | 250 | 1004 | Next Israeli government formed by December 15, 2026? |
+| 6 | 17.71 | 88.55 | 300 | 1352 | Next Israeli government formed by December 6, 2026? |
+| 7 | 16.35 | 81.77 | 182 | 1012 | Will TIME’s 2026 Person of the Year fall under Protest / |
+| 8 | 15.43 | 77.16 | 200 | 355 | P vs NP solved by March 31, 2027? |
+| 9 | 15.05 | 75.26 | 500 | 2104 | US x Iran effective ceasefire continues through January  |
+| 10 | 14.41 | 72.06 | 200 | 571 | P vs NP solved by December 31, 2027? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 40.00 | 200.00 | Will RSA-2048 be factored by March 31, 2027? |
-| 2 | 40.00 | 200.00 | Will RSA-2048 be factored by December 31, 2027? |
-| 3 | 20.00 | 100.00 | Will CoreWeave (CRWV) get a credit rating downgrade befo |
-| 4 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
-| 5 | 16.00 | 80.00 | Will CoreWeave or any subsidiary default before 2028? |
-| 6 | 16.00 | 80.00 | Will IREN or any subsidiary default before 2028? |
-| 7 | 16.00 | 80.00 | Will Core Scientific or any subsidiary default before 20 |
-| 8 | 14.20 | 71.00 | Will the US Section 232 tariff rate on Canadian primary  |
-| 9 | 14.00 | 70.00 | JD Vance Republican nomination odds leader on March 31? |
-| 10 | 13.60 | 68.00 | Will no second mandate to form a government be given aft |
+| 1 | 20.00 | 100.00 | Will Core Scientific (CORZ) get a credit rating downgrad |
+| 2 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
+| 3 | 20.00 | 100.00 | Vote of confidence in Knesset by December 6, 2026? |
+| 4 | 20.00 | 100.00 | Odd Perfect Number Problem solved by end of 2027? |
+| 5 | 20.00 | 100.00 | Ramsey Number R(5,5) solved by end of 2027? |
+| 6 | 13.00 | 65.00 | Jon Ossoff Democratic nomination odds leader on December |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-11-30T05:27:48Z`
+- ts: `2026-12-01T05:37:38Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
