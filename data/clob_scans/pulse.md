@@ -1,38 +1,38 @@
-# CLOB pulse — 2026-12-01T13:22:51Z
+# CLOB pulse — 2026-12-02T12:59:43Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
 - Scored: 250  competed: 245  near-zero: 5
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 17.5212%/day (gross)
+- Top-20 competed avg yield: 19.0353%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 52.28 | 261.38 | 300 | 151 | Next Israeli government formed by December 6, 2026? |
-| 2 | 31.52 | 157.61 | 200 | 153 | Netanyahu out by December 6, 2026? |
-| 3 | 28.98 | 144.89 | 250 | 473 | Next Israeli government formed by December 15, 2026? |
-| 4 | 20.41 | 102.05 | 126 | 119 | Will Eurozone GDP growth in Q4 2026 be between 1.2% and  |
-| 5 | 19.20 | 95.98 | 100 | 212 | Will Core Scientific (CORZ) get a credit rating downgrad |
-| 6 | 18.80 | 93.99 | 100 | 123 | Legendre's Conjecture solved by end of 2027? |
-| 7 | 18.57 | 92.85 | 100 | 83 | Hadamard Matrix Conjecture solved by end of 2027? |
-| 8 | 18.48 | 92.41 | 100 | 224 | Will TeraWulf (WULF) get a credit rating downgrade befor |
-| 9 | 13.76 | 68.78 | 125 | 348 | Will Germany GDP growth in Q4 2026 be at least 1.9%? |
-| 10 | 13.63 | 68.15 | 100 | 444 | Strong Goldbach Conjecture solved by end of 2027? |
+| 1 | 47.10 | 235.52 | 300 | 248 | Next Israeli government formed by December 6, 2026? |
+| 2 | 33.17 | 165.85 | 200 | 80 | Netanyahu out by December 6, 2026? |
+| 3 | 33.11 | 165.56 | 250 | 554 | Kimberly Powell announced resignation or removal by Dece |
+| 4 | 25.53 | 127.63 | 341 | 966 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
+| 5 | 23.93 | 119.67 | 250 | 731 | Next Israeli government formed by December 15, 2026? |
+| 6 | 19.47 | 97.37 | 205 | 638 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
+| 7 | 18.24 | 91.22 | 150 | 1205 | Government shutdown by December 12? |
+| 8 | 16.68 | 83.40 | 100 | 412 | Will SoftBank Group get a credit rating downgrade before |
+| 9 | 16.54 | 82.68 | 100 | 169 | Will CoreWeave default before 2028? |
+| 10 | 15.64 | 78.22 | 100 | 80 | Will Donald Trump publicly insult Hakeem Jeffries by Dec |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 39.00 | 195.00 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
-| 2 | 20.00 | 100.00 | Will SoftBank Group get a credit rating downgrade before |
-| 3 | 19.85 | 99.25 | Vote of confidence in Knesset by December 6, 2026? |
-| 4 | 11.80 | 59.00 | Will "The Hunger Games: Sunrise on the Reaping" 3rd Week |
-| 5 | 11.20 | 56.00 | Will "The Hunger Games: Sunrise on the Reaping" 3rd Week |
+| 1 | 32.80 | 164.00 | Will between 186 and 187 Deputies vote “Yes” in Feijóo’s |
+| 2 | 31.20 | 156.00 | Will the next governing coalition of Israel consist of Y |
+| 3 | 20.00 | 100.00 | Will TeraWulf (WULF) get a credit rating downgrade befor |
+| 4 | 20.00 | 100.00 | Will UMich Consumer Sentiment be between 53.0 and 55.9 i |
+| 5 | 20.00 | 100.00 | Next New Zealand government formed by December 31, 2026? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-01T13:22:52Z`
+- ts: `2026-12-02T12:59:43Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a

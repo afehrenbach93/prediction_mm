@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-01T13:22:51Z",
+  "ts": "2026-12-02T12:59:43Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
@@ -8,158 +8,158 @@
   "near_zero": 5,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 17.5212,
+  "top20_competed_avg_yield_pct": 19.0353,
   "top10_competed": [
     {
       "question": "Next Israeli government formed by December 6, 2026?",
       "slug": "next-israeli-government-formed-by-december-6-2026",
       "daily_rate": 300.0,
-      "qual_notional": 150.69,
-      "est_daily": 261.3803,
-      "yield_pct": 52.2761,
-      "mid": "0.33",
+      "qual_notional": 248.26,
+      "est_daily": 235.5164,
+      "yield_pct": 47.1033,
+      "mid": "0.14",
       "near_zero": false
     },
     {
       "question": "Netanyahu out by December 6, 2026?",
       "slug": "netanyahu-out-by-december-6-2026",
       "daily_rate": 200.0,
-      "qual_notional": 153.05,
-      "est_daily": 157.6081,
-      "yield_pct": 31.5216,
-      "mid": "0.275",
+      "qual_notional": 80.26,
+      "est_daily": 165.8549,
+      "yield_pct": 33.171,
+      "mid": "0.285",
+      "near_zero": false
+    },
+    {
+      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+      "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+      "daily_rate": 250.0,
+      "qual_notional": 554.41,
+      "est_daily": 165.556,
+      "yield_pct": 33.1112,
+      "mid": "0.33",
+      "near_zero": false
+    },
+    {
+      "question": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
+      "slug": "will-jugoslav-gasic-be-the-next-prime-minister-of-serbia",
+      "daily_rate": 341.0,
+      "qual_notional": 965.87,
+      "est_daily": 127.6277,
+      "yield_pct": 25.5255,
+      "mid": "0.252",
       "near_zero": false
     },
     {
       "question": "Next Israeli government formed by December 15, 2026?",
       "slug": "next-israeli-government-formed-by-december-15-2026",
       "daily_rate": 250.0,
-      "qual_notional": 473.23,
-      "est_daily": 144.8933,
-      "yield_pct": 28.9787,
-      "mid": "0.62",
+      "qual_notional": 730.54,
+      "est_daily": 119.669,
+      "yield_pct": 23.9338,
+      "mid": "0.65",
       "near_zero": false
     },
     {
-      "question": "Will Eurozone GDP growth in Q4 2026 be between 1.2% and 1.5%?",
-      "slug": "will-eurozone-gdp-growth-in-q4-2026-be-between-1pt2-and-1pt5",
-      "daily_rate": 126.0,
-      "qual_notional": 119.29,
-      "est_daily": 102.0525,
-      "yield_pct": 20.4105,
-      "mid": "0.54",
+      "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+      "slug": "will-dejan-soskic-be-the-next-prime-minister-of-serbia",
+      "daily_rate": 205.0,
+      "qual_notional": 637.92,
+      "est_daily": 97.3695,
+      "yield_pct": 19.4739,
+      "mid": "0.18",
       "near_zero": false
     },
     {
-      "question": "Will Core Scientific (CORZ) get a credit rating downgrade before 2028?",
-      "slug": "will-core-scientific-get-a-credit-rating-downgrade-before-2028",
-      "daily_rate": 100.0,
-      "qual_notional": 212.0,
-      "est_daily": 95.9807,
-      "yield_pct": 19.1961,
-      "mid": "0.265",
+      "question": "Government shutdown by December 12?",
+      "slug": "government-shutdown-by-december-12",
+      "daily_rate": 150.0,
+      "qual_notional": 1204.98,
+      "est_daily": 91.2159,
+      "yield_pct": 18.2432,
+      "mid": "0.16",
       "near_zero": false
-    },
-    {
-      "question": "Legendre's Conjecture solved by end of 2027?",
-      "slug": "legendres-conjecture-solved-by-end-of-2027",
-      "daily_rate": 100.0,
-      "qual_notional": 123.2,
-      "est_daily": 93.9868,
-      "yield_pct": 18.7974,
-      "mid": "0.32",
-      "near_zero": false
-    },
-    {
-      "question": "Hadamard Matrix Conjecture solved by end of 2027?",
-      "slug": "hadamard-matrix-conjecture-solved-by-end-of-2027",
-      "daily_rate": 100.0,
-      "qual_notional": 82.71,
-      "est_daily": 92.8455,
-      "yield_pct": 18.5691,
-      "mid": "0.36",
-      "near_zero": false
-    },
-    {
-      "question": "Will TeraWulf (WULF) get a credit rating downgrade before 2028?",
-      "slug": "will-terawulf-get-a-credit-rating-downgrade-before-2028",
-      "daily_rate": 100.0,
-      "qual_notional": 224.38,
-      "est_daily": 92.4081,
-      "yield_pct": 18.4816,
-      "mid": "0.345",
-      "near_zero": false
-    },
-    {
-      "question": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
-      "slug": "will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
-      "daily_rate": 125.0,
-      "qual_notional": 347.86,
-      "est_daily": 68.7842,
-      "yield_pct": 13.7568,
-      "mid": "0.5",
-      "near_zero": false
-    },
-    {
-      "question": "Strong Goldbach Conjecture solved by end of 2027?",
-      "slug": "strong-goldbach-conjecture-solved-by-end-of-2027",
-      "daily_rate": 100.0,
-      "qual_notional": 444.24,
-      "est_daily": 68.1478,
-      "yield_pct": 13.6296,
-      "mid": "0.325",
-      "near_zero": false
-    }
-  ],
-  "top10_near_zero": [
-    {
-      "question": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
-      "slug": "will-jugoslav-gasic-be-the-next-prime-minister-of-serbia",
-      "daily_rate": 195.0,
-      "qual_notional": 0.0,
-      "est_daily": 195.0,
-      "yield_pct": 39.0,
-      "mid": "0.2195",
-      "near_zero": true
     },
     {
       "question": "Will SoftBank Group get a credit rating downgrade before 2028?",
       "slug": "will-softbank-group-get-a-credit-rating-downgrade-before-2028",
       "daily_rate": 100.0,
+      "qual_notional": 411.76,
+      "est_daily": 83.3951,
+      "yield_pct": 16.679,
+      "mid": "0.5",
+      "near_zero": false
+    },
+    {
+      "question": "Will CoreWeave default before 2028?",
+      "slug": "will-coreweave-default-before-2028-1",
+      "daily_rate": 100.0,
+      "qual_notional": 168.8,
+      "est_daily": 82.6753,
+      "yield_pct": 16.5351,
+      "mid": "0.29",
+      "near_zero": false
+    },
+    {
+      "question": "Will Donald Trump publicly insult Hakeem Jeffries by December 31, 2026?",
+      "slug": "will-donald-trump-publicly-insult-hakeem-jeffries-by-december-31-2026",
+      "daily_rate": 100.0,
+      "qual_notional": 80.05,
+      "est_daily": 78.2193,
+      "yield_pct": 15.6439,
+      "mid": "0.285",
+      "near_zero": false
+    }
+  ],
+  "top10_near_zero": [
+    {
+      "question": "Will between 186 and 187 Deputies vote \u201cYes\u201d in Feij\u00f3o\u2019s first investiture vote?",
+      "slug": "will-186-187-deputies-vote-yes-in-feijoo-first-investiture-vote",
+      "daily_rate": 164.0,
+      "qual_notional": 0.0,
+      "est_daily": 164.0,
+      "yield_pct": 32.8,
+      "mid": "0.485",
+      "near_zero": true
+    },
+    {
+      "question": "Will the next governing coalition of Israel consist of Yashar + Together + YB + ",
+      "slug": "will-the-next-israeli-coalition-be-y-t-b-d",
+      "daily_rate": 156.0,
+      "qual_notional": 0.0,
+      "est_daily": 156.0,
+      "yield_pct": 31.2,
+      "mid": "0.5165",
+      "near_zero": true
+    },
+    {
+      "question": "Will TeraWulf (WULF) get a credit rating downgrade before 2028?",
+      "slug": "will-terawulf-get-a-credit-rating-downgrade-before-2028",
+      "daily_rate": 100.0,
       "qual_notional": 0.0,
       "est_daily": 100.0,
       "yield_pct": 20.0,
-      "mid": "0.44",
+      "mid": "0.14",
       "near_zero": true
     },
     {
-      "question": "Vote of confidence in Knesset by December 6, 2026?",
-      "slug": "vote-of-confidence-in-knesset-by-december-6-2026",
+      "question": "Will UMich Consumer Sentiment be between 53.0 and 55.9 in December?",
+      "slug": "will-umich-consumer-sentiment-be-between-53pt0-and-55pt9-in-december",
       "daily_rate": 100.0,
-      "qual_notional": 44.88,
-      "est_daily": 99.2524,
-      "yield_pct": 19.8505,
-      "mid": "0.34",
+      "qual_notional": 0.0,
+      "est_daily": 100.0,
+      "yield_pct": 20.0,
+      "mid": "0.595",
       "near_zero": true
     },
     {
-      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend Box Office be betwee",
-      "slug": "will-the-hunger-games-sunrise-on-the-reaping-3rd-weekend-box-office-be-between-20m-and-22pt5m",
-      "daily_rate": 59.0,
+      "question": "Next New Zealand government formed by December 31, 2026?",
+      "slug": "next-new-zealand-government-formed-by-december-31-2026",
+      "daily_rate": 100.0,
       "qual_notional": 0.0,
-      "est_daily": 59.0,
-      "yield_pct": 11.8,
-      "mid": "0.415",
-      "near_zero": true
-    },
-    {
-      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend Box Office be betwee",
-      "slug": "will-the-hunger-games-sunrise-on-the-reaping-3rd-weekend-box-office-be-between-22pt5m-and-25m",
-      "daily_rate": 56.0,
-      "qual_notional": 0.0,
-      "est_daily": 56.0,
-      "yield_pct": 11.2,
-      "mid": "0.405",
+      "est_daily": 100.0,
+      "yield_pct": 20.0,
+      "mid": "0.68",
       "near_zero": true
     }
   ],
@@ -169,7 +169,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-12-01.csv"
+      "2026-12-02.csv"
     ]
   }
 }
