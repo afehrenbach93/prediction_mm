@@ -1,195 +1,205 @@
 {
-  "ts": "2026-12-05T22:13:50Z",
+  "ts": "2026-12-06T05:04:56Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
   "scored_markets": 250,
-  "competed": 240,
-  "near_zero": 10,
+  "competed": 237,
+  "near_zero": 13,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 13.9749,
+  "top20_competed_avg_yield_pct": 10.2351,
   "top10_competed": [
     {
-      "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-      "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
+      "question": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
+      "slug": "will-the-fed-hikepausehike-in-the-next-three-decisions-decjanmar-2027",
+      "daily_rate": 214.0,
+      "qual_notional": 494.22,
+      "est_daily": 94.2201,
+      "yield_pct": 18.844,
+      "mid": "0.375",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the June ",
+      "slug": "will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-june-2027-meeting",
+      "daily_rate": 100.0,
+      "qual_notional": 124.24,
+      "est_daily": 92.6282,
+      "yield_pct": 18.5256,
+      "mid": "0.505",
+      "near_zero": false
+    },
+    {
+      "question": "P vs BQP proven unequal by end of 2027?",
+      "slug": "p-vs-bqp-proven-unequal-by-end-of-2027",
+      "daily_rate": 450.0,
+      "qual_notional": 4086.76,
+      "est_daily": 84.0002,
+      "yield_pct": 16.8,
+      "mid": "0.135",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
+      "slug": "will-the-fed-hikehikepause-in-the-next-three-decisions-decjanmar-2027",
+      "daily_rate": 130.0,
+      "qual_notional": 573.7,
+      "est_daily": 72.2809,
+      "yield_pct": 14.4562,
+      "mid": "0.25",
+      "near_zero": false
+    },
+    {
+      "question": "Will the Swiss National Bank make no change to the SNB policy rate at the June m",
+      "slug": "will-the-swiss-national-bank-make-no-change-to-the-snb-policy-rate-at-the-june-2027-meeting",
+      "daily_rate": 100.0,
+      "qual_notional": 752.0,
+      "est_daily": 63.718,
+      "yield_pct": 12.7436,
+      "mid": "0.47",
+      "near_zero": false
+    },
+    {
+      "question": "Will a polynomial-time classical factoring algorithm be found by March 31, 2027?",
+      "slug": "polynomial-time-classical-factoring-algorithm-found-by-march-31-2027",
+      "daily_rate": 200.0,
+      "qual_notional": 738.57,
+      "est_daily": 52.7963,
+      "yield_pct": 10.5593,
+      "mid": "0.165",
+      "near_zero": false
+    },
+    {
+      "question": "P vs BQP proven equal by end of 2027?",
+      "slug": "p-vs-bqp-proven-equal-by-end-of-2027",
+      "daily_rate": 400.0,
+      "qual_notional": 3036.0,
+      "est_daily": 49.9319,
+      "yield_pct": 9.9864,
+      "mid": "0.125",
+      "near_zero": false
+    },
+    {
+      "question": "Taylor Swift pregnant by June 30, 2027?",
+      "slug": "taylor-swift-pregnant-by-june-30-2027",
+      "daily_rate": 100.0,
+      "qual_notional": 288.32,
+      "est_daily": 48.3786,
+      "yield_pct": 9.6757,
+      "mid": "0.44",
+      "near_zero": false
+    },
+    {
+      "question": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
+      "slug": "bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027",
       "daily_rate": 300.0,
-      "qual_notional": 60.22,
-      "est_daily": 284.9295,
-      "yield_pct": 56.9859,
-      "mid": "0.465",
+      "qual_notional": 2885.88,
+      "est_daily": 44.8504,
+      "yield_pct": 8.9701,
+      "mid": "0.169",
       "near_zero": false
     },
     {
       "question": "Will TIME\u2019s 2026 Person of the Year fall under Tech / AI / Space?",
       "slug": "will-times-2026-person-of-the-year-fall-under-tech-ai-space",
-      "daily_rate": 155.0,
-      "qual_notional": 906.71,
-      "est_daily": 125.8518,
-      "yield_pct": 25.1704,
-      "mid": "0.14",
-      "near_zero": false
-    },
-    {
-      "question": "Will UMich Consumer Sentiment be between 53.0 and 55.9 in December?",
-      "slug": "will-umich-consumer-sentiment-be-between-53pt0-and-55pt9-in-december",
-      "daily_rate": 130.0,
-      "qual_notional": 211.25,
-      "est_daily": 93.1946,
-      "yield_pct": 18.6389,
-      "mid": "0.57",
-      "near_zero": false
-    },
-    {
-      "question": "Will P vs BQP be solved by March 31, 2027?",
-      "slug": "will-p-vs-bqp-be-solved-by-march-31-2027",
-      "daily_rate": 600.0,
-      "qual_notional": 6070.43,
-      "est_daily": 79.3358,
-      "yield_pct": 15.8672,
-      "mid": "0.1595",
-      "near_zero": false
-    },
-    {
-      "question": "Cloudflare warning revealed as an RSA weakness by March 31?",
-      "slug": "cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31",
-      "daily_rate": 300.0,
-      "qual_notional": 1572.15,
-      "est_daily": 68.1948,
-      "yield_pct": 13.639,
-      "mid": "0.135",
-      "near_zero": false
-    },
-    {
-      "question": "Will UMich Consumer Sentiment be between 56.0 and 58.9 in December?",
-      "slug": "will-umich-consumer-sentiment-be-between-56pt0-and-58pt9-in-december",
-      "daily_rate": 70.0,
-      "qual_notional": 102.12,
-      "est_daily": 67.8021,
-      "yield_pct": 13.5604,
-      "mid": "0.276",
-      "near_zero": false
-    },
-    {
-      "question": "Will the ECB make no change to the deposit facility rate at the April meeting?",
-      "slug": "will-the-ecb-make-no-change-to-the-deposit-facility-rate-at-the-april-2027-meeting",
-      "daily_rate": 75.0,
-      "qual_notional": 62.15,
-      "est_daily": 64.3762,
-      "yield_pct": 12.8752,
-      "mid": "0.55",
-      "near_zero": false
-    },
-    {
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "slug": "next-israeli-government-formed-by-december-15-2026",
-      "daily_rate": 250.0,
-      "qual_notional": 2598.47,
-      "est_daily": 63.3281,
-      "yield_pct": 12.6656,
-      "mid": "0.85",
-      "near_zero": false
-    },
-    {
-      "question": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-      "slug": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
-      "daily_rate": 75.0,
-      "qual_notional": 305.22,
-      "est_daily": 60.5939,
-      "yield_pct": 12.1188,
-      "mid": "0.41",
-      "near_zero": false
-    },
-    {
-      "question": "Predict.fun FDV above $600M one day after launch?",
-      "slug": "predictfun-fdv-above-600m-one-day-after-launch",
-      "daily_rate": 50.0,
-      "qual_notional": 3946.19,
-      "est_daily": 49.0304,
-      "yield_pct": 9.8061,
-      "mid": "0.744",
+      "daily_rate": 220.0,
+      "qual_notional": 3388.31,
+      "est_daily": 43.9612,
+      "yield_pct": 8.7922,
+      "mid": "0.18",
       "near_zero": false
     }
   ],
   "top10_near_zero": [
     {
-      "question": "Will the Bank of Canada make no change to the target for the overnight rate at t",
-      "slug": "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
-      "daily_rate": 110.0,
-      "qual_notional": 0.0,
-      "est_daily": 110.0,
-      "yield_pct": 22.0,
-      "mid": "0.6",
-      "near_zero": true
-    },
-    {
-      "question": "Will Stripe have the second highest private market valuation at the end of Decem",
-      "slug": "will-stripe-have-the-second-highest-private-market-valuation-on-december-31-2026",
-      "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.212",
-      "near_zero": true
-    },
-    {
-      "question": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at ",
-      "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-march-2027-interest-rate-announcement",
-      "daily_rate": 90.0,
-      "qual_notional": 0.0,
-      "est_daily": 90.0,
-      "yield_pct": 18.0,
-      "mid": "0.36",
-      "near_zero": true
-    },
-    {
-      "question": "Democratic 2028 presidential odds 66-68% on December 11?",
-      "slug": "democratic-2028-presidential-odds-66-68-on-december-11",
-      "daily_rate": 57.0,
-      "qual_notional": 0.0,
-      "est_daily": 57.0,
-      "yield_pct": 11.4,
-      "mid": "0.575",
-      "near_zero": true
-    },
-    {
-      "question": "Will the total domestic gross for \"Dune: Part Three\" be between $350M and $375M ",
-      "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-350m-and-375m-by-january-31",
-      "daily_rate": 55.0,
-      "qual_notional": 0.0,
-      "est_daily": 55.0,
-      "yield_pct": 11.0,
-      "mid": "0.225",
-      "near_zero": true
-    },
-    {
-      "question": "Will Juan Bravo be the next Spanish Minister of Finance?",
-      "slug": "will-juan-bravo-be-the-next-spanish-minister-of-finance",
-      "daily_rate": 54.0,
-      "qual_notional": 0.0,
-      "est_daily": 54.0,
-      "yield_pct": 10.8,
-      "mid": "0.575",
-      "near_zero": true
-    },
-    {
       "question": "Will MrBeast Gaming's next video get between 50 and 56 million views on week 1?",
       "slug": "will-mrbeast-gamings-next-video-get-50-56m-views-on-week-1-20261202",
+      "daily_rate": 108.0,
+      "qual_notional": 0.0,
+      "est_daily": 108.0,
+      "yield_pct": 21.6,
+      "mid": "0.485",
+      "near_zero": true
+    },
+    {
+      "question": "Will MrBeast Gaming's next video get between 56 and 62 million views on week 1?",
+      "slug": "will-mrbeast-gamings-next-video-get-56-62m-views-on-week-1-20261202",
+      "daily_rate": 95.0,
+      "qual_notional": 0.0,
+      "est_daily": 95.0,
+      "yield_pct": 19.0,
+      "mid": "0.46",
+      "near_zero": true
+    },
+    {
+      "question": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.1B and $1.2",
+      "slug": "will-the-total-domestic-gross-for-avengers-doomsday-be-between-1pt1b-and-1pt2b-by-january-31",
+      "daily_rate": 64.0,
+      "qual_notional": 0.0,
+      "est_daily": 64.0,
+      "yield_pct": 12.8,
+      "mid": "0.251",
+      "near_zero": true
+    },
+    {
+      "question": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+      "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
+      "daily_rate": 60.0,
+      "qual_notional": 0.0,
+      "est_daily": 60.0,
+      "yield_pct": 12.0,
+      "mid": "0.7",
+      "near_zero": true
+    },
+    {
+      "question": "Will TIME release no 2026 Person of the Year shortlist?",
+      "slug": "will-time-release-no-2026-person-of-the-year-shortlist",
       "daily_rate": 54.0,
       "qual_notional": 0.0,
       "est_daily": 54.0,
       "yield_pct": 10.8,
-      "mid": "0.505",
+      "mid": "0.485",
       "near_zero": true
     },
     {
-      "question": "Will the Bank of England make no change to the Bank Rate at the April meeting?",
-      "slug": "will-the-bank-of-england-make-no-change-to-the-bank-rate-at-the-april-2027-meeting",
-      "daily_rate": 51.0,
+      "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of Finance?",
+      "slug": "will-dejan-soskic-be-the-next-serbian-minister-of-finance",
+      "daily_rate": 54.0,
       "qual_notional": 0.0,
-      "est_daily": 51.0,
-      "yield_pct": 10.2,
-      "mid": "0.35",
+      "est_daily": 54.0,
+      "yield_pct": 10.8,
+      "mid": "0.425",
+      "near_zero": true
+    },
+    {
+      "question": "Will Vox have 4 ministers in the next Spanish government?",
+      "slug": "will-vox-have-4-ministers-in-the-next-spanish-government",
+      "daily_rate": 52.0,
+      "qual_notional": 0.0,
+      "est_daily": 52.0,
+      "yield_pct": 10.4,
+      "mid": "0.56",
+      "near_zero": true
+    },
+    {
+      "question": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
+      "slug": "will-aleksandar-baucal-be-the-next-serbian-minister-of-foreign-affairs",
+      "daily_rate": 52.0,
+      "qual_notional": 0.0,
+      "est_daily": 52.0,
+      "yield_pct": 10.4,
+      "mid": "0.26",
+      "near_zero": true
+    },
+    {
+      "question": "Next Claude Sonnet (5.6+) released by December 14, 2026?",
+      "slug": "next-claude-sonnet-5pt6-released-by-december-14-2026",
+      "daily_rate": 50.0,
+      "qual_notional": 0.0,
+      "est_daily": 50.0,
+      "yield_pct": 10.0,
+      "mid": "0.425",
       "near_zero": true
     },
     {
@@ -199,17 +209,7 @@
       "qual_notional": 0.0,
       "est_daily": 50.0,
       "yield_pct": 10.0,
-      "mid": "0.603",
-      "near_zero": true
-    },
-    {
-      "question": "Will two people dissent the January Fed decision?",
-      "slug": "will-two-people-dissent-the-january-fed-decision-20260730001232362",
-      "daily_rate": 50.0,
-      "qual_notional": 22.51,
-      "est_daily": 49.7788,
-      "yield_pct": 9.9558,
-      "mid": "0.225",
+      "mid": "0.737",
       "near_zero": true
     }
   ],
@@ -219,7 +219,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-12-05.csv"
+      "2026-12-06.csv"
     ]
   }
 }
