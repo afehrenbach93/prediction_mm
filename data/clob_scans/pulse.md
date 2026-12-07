@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-06T22:17:51Z
+# CLOB pulse — 2026-12-07T05:30:19Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 225  near-zero: 25
+- Scored: 250  competed: 233  near-zero: 17
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 8.327%/day (gross)
+- Top-20 competed avg yield: 14.3641%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 17.32 | 86.58 | 108 | 370 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 2 | 13.83 | 69.16 | 75 | 1368 | AI bubble burst in 2026? |
-| 3 | 11.10 | 55.47 | 285 | 2776 | Will the average Ornn H100 rental price in December 2026 |
-| 4 | 10.70 | 53.50 | 300 | 3758 | Jensen Huang announced resignation or removal again by D |
-| 5 | 9.97 | 49.84 | 200 | 896 | Will a polynomial-time classical factoring algorithm be  |
-| 6 | 8.33 | 41.66 | 285 | 2858 | Will the average Ornn B200 rental price in December 2026 |
-| 7 | 8.24 | 41.22 | 50 | 134 | Will Ognjen Pribićević be the next Serbian Minister of F |
-| 8 | 7.37 | 36.83 | 285 | 4674 | Will the average Ornn B200 rental price in December 2026 |
-| 9 | 7.32 | 36.61 | 51 | 250 | Will Donald Trump post 80-99 Truth Social posts from Dec |
-| 10 | 7.22 | 36.10 | 285 | 4482 | Will the average Ornn B200 rental price in December 2026 |
+| 1 | 37.67 | 188.36 | 288 | 1031 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
+| 2 | 27.17 | 135.83 | 300 | 585 | Next Israeli government formed by December 11, 2026? |
+| 3 | 21.00 | 105.00 | 105 | 192 | Will the average Ornn B200 rental price in March 2027 be |
+| 4 | 18.76 | 93.78 | 100 | 60 | Will "NITROUS" first week sales be at least 180k? |
+| 5 | 17.63 | 88.16 | 101 | 155 | Will the Swiss National Bank make no change to the SNB p |
+| 6 | 17.58 | 87.91 | 135 | 565 | Will Vesna Spasojević Brkić be the next Prime Minister o |
+| 7 | 15.82 | 79.11 | 285 | 1629 | Will the average Ornn H200 rental price in December 2026 |
+| 8 | 14.04 | 70.22 | 200 | 1235 | Will Bitcoin's cryptography be broken by December 31, 20 |
+| 9 | 12.01 | 60.03 | 75 | 876 | AI bubble burst in 2026? |
+| 10 | 11.90 | 59.51 | 60 | 143 | Cloudflare warning finding revealed as OpenAI's by March |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 60.00 | 300.00 | Next Israeli government formed by December 9, 2026? |
-| 2 | 60.00 | 300.00 | Next Israeli government formed by December 11, 2026? |
-| 3 | 26.60 | 133.00 | Will MrBeast Gaming's next video get at least 68 million |
-| 4 | 20.00 | 100.00 | Anthropic announces its own chip before 2028? |
-| 5 | 20.00 | 100.00 | OpenAI's Broadcom chip serves a public model before 2028 |
-| 6 | 20.00 | 100.00 | Will "NITROUS" first week sales be at least 180k? |
-| 7 | 17.80 | 89.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 8 | 15.60 | 78.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 9 | 14.20 | 71.00 | Will "All I Want For Christmas Is You - Mariah Carey" be |
-| 10 | 14.00 | 70.00 | Will Marine Le Pen win the most votes in the first round |
+| 1 | 40.00 | 200.00 | Will Ethereum's cryptography be broken by December 31, 2 |
+| 2 | 40.00 | 200.00 | Will Ethereum's cryptography be broken by December 31, 2 |
+| 3 | 40.00 | 200.00 | Will Solana's cryptography be broken by December 31, 202 |
+| 4 | 40.00 | 200.00 | Will Solana's cryptography be broken by December 31, 202 |
+| 5 | 26.60 | 133.00 | Will the next governing coalition of Israel consist of Y |
+| 6 | 22.40 | 112.00 | Will MrBeast Gaming's next video get at least 68 million |
+| 7 | 20.80 | 104.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
+| 8 | 19.80 | 99.00 | Will the Swiss National Bank increase the SNB policy rat |
+| 9 | 16.80 | 84.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
+| 10 | 15.20 | 76.00 | Democratic 2028 presidential odds 66-68% on December 11? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-06T22:17:51Z`
+- ts: `2026-12-07T05:30:19Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
