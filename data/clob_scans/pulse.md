@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-07T05:30:19Z
+# CLOB pulse — 2026-12-08T04:09:09Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 233  near-zero: 17
+- Scored: 250  competed: 229  near-zero: 21
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 14.3641%/day (gross)
+- Top-20 competed avg yield: 12.1774%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 37.67 | 188.36 | 288 | 1031 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
-| 2 | 27.17 | 135.83 | 300 | 585 | Next Israeli government formed by December 11, 2026? |
-| 3 | 21.00 | 105.00 | 105 | 192 | Will the average Ornn B200 rental price in March 2027 be |
-| 4 | 18.76 | 93.78 | 100 | 60 | Will "NITROUS" first week sales be at least 180k? |
-| 5 | 17.63 | 88.16 | 101 | 155 | Will the Swiss National Bank make no change to the SNB p |
-| 6 | 17.58 | 87.91 | 135 | 565 | Will Vesna Spasojević Brkić be the next Prime Minister o |
-| 7 | 15.82 | 79.11 | 285 | 1629 | Will the average Ornn H200 rental price in December 2026 |
-| 8 | 14.04 | 70.22 | 200 | 1235 | Will Bitcoin's cryptography be broken by December 31, 20 |
-| 9 | 12.01 | 60.03 | 75 | 876 | AI bubble burst in 2026? |
-| 10 | 11.90 | 59.51 | 60 | 143 | Cloudflare warning finding revealed as OpenAI's by March |
+| 1 | 21.61 | 108.07 | 117 | 181 | Will the median home value in Miami be at least $870,000 |
+| 2 | 19.54 | 97.72 | 300 | 2675 | Next Israeli government formed by December 11, 2026? |
+| 3 | 17.74 | 88.71 | 200 | 1578 | Ethereum quantum-resistant signature upgrade activated b |
+| 4 | 16.44 | 82.21 | 300 | 2290 | Next Israeli government formed by December 12, 2026? |
+| 5 | 15.04 | 75.21 | 100 | 142 | Will "Mr. Irrelevant" score at least 85 on the Rotten To |
+| 6 | 14.50 | 72.50 | 200 | 693 | Ethereum quantum-resistant signature upgrade activated b |
+| 7 | 12.84 | 64.19 | 100 | 287 | Will Sleigh Ride - The Ronettes be in the Billboard Top  |
+| 8 | 12.21 | 61.03 | 90 | 395 | Will the Ornn H100 Index be between $3.00 and $3.25 on D |
+| 9 | 11.49 | 57.43 | 67 | 313 | Will 2026 rank between 7th and 9th among the highest dom |
+| 10 | 10.98 | 54.92 | 285 | 1524 | Will the average Ornn H200 rental price in December 2026 |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 40.00 | 200.00 | Will Ethereum's cryptography be broken by December 31, 2 |
-| 2 | 40.00 | 200.00 | Will Ethereum's cryptography be broken by December 31, 2 |
-| 3 | 40.00 | 200.00 | Will Solana's cryptography be broken by December 31, 202 |
-| 4 | 40.00 | 200.00 | Will Solana's cryptography be broken by December 31, 202 |
-| 5 | 26.60 | 133.00 | Will the next governing coalition of Israel consist of Y |
-| 6 | 22.40 | 112.00 | Will MrBeast Gaming's next video get at least 68 million |
-| 7 | 20.80 | 104.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 8 | 19.80 | 99.00 | Will the Swiss National Bank increase the SNB policy rat |
-| 9 | 16.80 | 84.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 10 | 15.20 | 76.00 | Democratic 2028 presidential odds 66-68% on December 11? |
+| 1 | 40.00 | 200.00 | Solana quantum-resistant signature upgrade activated by  |
+| 2 | 39.95 | 199.74 | Solana quantum-resistant signature upgrade activated by  |
+| 3 | 24.20 | 121.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
+| 4 | 20.00 | 100.00 | Will Partido Popular (PP) win the Madrid regional electi |
+| 5 | 19.00 | 95.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
+| 6 | 17.60 | 88.00 | Will "The Hunger Games: Sunrise on the Reaping" 4th Week |
+| 7 | 16.80 | 84.00 | Will MrBeast Gaming's next video get at least 68 million |
+| 8 | 15.20 | 76.00 | Will Partido Socialista Obrero Español (PSOE) win the Ca |
+| 9 | 13.60 | 68.00 | Will the median home value in Miami be between $851,000  |
+| 10 | 13.40 | 67.00 | Will "The Hunger Games: Sunrise on the Reaping" 4th Week |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-07T05:30:19Z`
+- ts: `2026-12-08T04:09:09Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
