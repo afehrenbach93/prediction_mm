@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-09T01:13:27Z
+# CLOB pulse — 2026-12-09T08:50:05Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 235  near-zero: 15
+- Scored: 250  competed: 238  near-zero: 12
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 15.4367%/day (gross)
+- Top-20 competed avg yield: 15.4862%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 47.98 | 239.88 | 333 | 308 | Will Lindsay Clancy be the #1 searched person on Google  |
-| 2 | 26.31 | 131.57 | 339 | 1673 | Will Lindsay Clancy be the #1 searched person on Google  |
-| 3 | 22.60 | 112.98 | 415 | 1468 | Will Flávio Bolsonaro be the #1 searched person on Googl |
-| 4 | 19.72 | 98.58 | 108 | 173 | Will the Reserve Bank of New Zealand make no change to t |
-| 5 | 17.54 | 87.69 | 123 | 95 | Will Nancy Guthrie be the #1 searched person on Google i |
-| 6 | 17.02 | 85.11 | 100 | 225 | Will Germany GDP growth in Q4 2026 be at least 1.9%? |
-| 7 | 16.95 | 84.73 | 200 | 784 | Will NVIDIA (NVDA) file a financial restatement by March |
-| 8 | 16.23 | 81.16 | 92 | 119 | Will the Reserve Bank of New Zealand increase the offici |
-| 9 | 14.16 | 70.79 | 84 | 140 | Will Krillion be the #1 searched game on Google this yea |
-| 10 | 13.58 | 67.92 | 76 | 123 | Will Mexico GDP growth in Q4 2026 be between 2.0% and 2. |
+| 1 | 93.82 | 469.09 | 500 | 532 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
+| 2 | 22.14 | 110.72 | 117 | 194 | Will the Bank of England increase the Bank Rate by 25 bp |
+| 3 | 20.63 | 103.17 | 250 | 821 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
+| 4 | 17.08 | 85.41 | 117 | 211 | Will China's annual inflation in 2026 be between 0.6% an |
+| 5 | 16.28 | 81.39 | 83 | 123 | Will China's annual inflation in 2026 be between 0.1% an |
+| 6 | 13.73 | 68.64 | 200 | 1173 | Cloudflare warning revealed as an elliptic-curve weaknes |
+| 7 | 13.26 | 66.30 | 187 | 1487 | Will TIME’s 2026 Person of the Year fall under Tech / AI |
+| 8 | 12.76 | 63.80 | 68 | 220 | Will Progressive Netherlands (PRO) win the most seats in |
+| 9 | 11.57 | 57.87 | 58 | 82 | Will neither Gabriel Attal nor Édouard Philippe be on th |
+| 10 | 11.45 | 57.27 | 91 | 293 | Will Germany GDP growth in Q4 2026 be at least 1.9%? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 112.40 | 562.00 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
-| 2 | 30.60 | 153.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 3 | 29.40 | 147.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 4 | 27.20 | 136.00 | Will the Bank of Brazil make no change to the target for |
-| 5 | 23.20 | 116.00 | Will GTA VI be the #1 searched game on Google this year? |
-| 6 | 17.20 | 86.00 | Will Bad Bunny be the #2 searched person on Google this  |
-| 7 | 13.00 | 65.00 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 8 | 11.40 | 57.00 | Will Dejan Šoškić be the next Serbian Minister of Financ |
-| 9 | 11.20 | 56.00 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 10 | 10.40 | 52.00 | Will the total domestic gross for "Dune: Part Three" be  |
+| 1 | 35.80 | 179.00 | Will Nicola Peltz be the #1 searched actor on Google thi |
+| 2 | 31.40 | 157.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
+| 3 | 28.60 | 143.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
+| 4 | 20.60 | 103.00 | Will the Bank of Russia make no change to the key rate a |
+| 5 | 13.60 | 68.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
+| 6 | 13.20 | 66.00 | Will Germany GDP growth in Q4 2026 be between 1.6% and 1 |
+| 7 | 11.99 | 59.97 | Will the total domestic gross for "Dune: Part Three" be  |
+| 8 | 11.20 | 56.00 | Will Partido Socialista Obrero Español (PSOE) win the Ca |
+| 9 | 11.00 | 55.00 | Will the Bank of Russia increase the key rate by 25 bps  |
+| 10 | 10.60 | 53.00 | Will TIME release no 2026 Person of the Year shortlist? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-09T01:13:27Z`
+- ts: `2026-12-09T08:50:05Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
