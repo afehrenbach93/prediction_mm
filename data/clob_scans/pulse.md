@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-09T08:50:05Z
+# CLOB pulse — 2026-12-10T05:35:08Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 238  near-zero: 12
+- Scored: 250  competed: 228  near-zero: 22
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 15.4862%/day (gross)
+- Top-20 competed avg yield: 17.133%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 93.82 | 469.09 | 500 | 532 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
-| 2 | 22.14 | 110.72 | 117 | 194 | Will the Bank of England increase the Bank Rate by 25 bp |
-| 3 | 20.63 | 103.17 | 250 | 821 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
-| 4 | 17.08 | 85.41 | 117 | 211 | Will China's annual inflation in 2026 be between 0.6% an |
-| 5 | 16.28 | 81.39 | 83 | 123 | Will China's annual inflation in 2026 be between 0.1% an |
-| 6 | 13.73 | 68.64 | 200 | 1173 | Cloudflare warning revealed as an elliptic-curve weaknes |
-| 7 | 13.26 | 66.30 | 187 | 1487 | Will TIME’s 2026 Person of the Year fall under Tech / AI |
-| 8 | 12.76 | 63.80 | 68 | 220 | Will Progressive Netherlands (PRO) win the most seats in |
-| 9 | 11.57 | 57.87 | 58 | 82 | Will neither Gabriel Attal nor Édouard Philippe be on th |
-| 10 | 11.45 | 57.27 | 91 | 293 | Will Germany GDP growth in Q4 2026 be at least 1.9%? |
+| 1 | 36.79 | 183.93 | 395 | 5027 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
+| 2 | 28.30 | 141.51 | 274 | 1314 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
+| 3 | 26.91 | 134.53 | 200 | 360 | Will Anthropic (ANT) guide 2027 revenue above $130B? |
+| 4 | 23.41 | 117.06 | 500 | 4128 | Will Alexandria Ocasio-Cortez be TIME Person of the Year |
+| 5 | 20.84 | 104.22 | 1000 | 7223 | Will Abdul El-Sayed be TIME Person of the Year 2026? |
+| 6 | 16.83 | 84.14 | 285 | 3967 | Will the average Ornn H200 rental price in December 2026 |
+| 7 | 16.60 | 83.01 | 200 | 365 | Will Anthropic (ANT) guide 2027 revenue above $140B? |
+| 8 | 16.60 | 82.98 | 200 | 1218 | Will Anthropic (ANT) guide 2027 revenue above $110B? |
+| 9 | 16.42 | 82.10 | 200 | 668 | Will Anthropic (ANT) guide 2027 revenue above $150B? |
+| 10 | 15.83 | 79.13 | 200 | 1304 | Cloudflare warning revealed as an elliptic-curve weaknes |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 35.80 | 179.00 | Will Nicola Peltz be the #1 searched actor on Google thi |
-| 2 | 31.40 | 157.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 3 | 28.60 | 143.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 4 | 20.60 | 103.00 | Will the Bank of Russia make no change to the key rate a |
-| 5 | 13.60 | 68.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
-| 6 | 13.20 | 66.00 | Will Germany GDP growth in Q4 2026 be between 1.6% and 1 |
-| 7 | 11.99 | 59.97 | Will the total domestic gross for "Dune: Part Three" be  |
-| 8 | 11.20 | 56.00 | Will Partido Socialista Obrero Español (PSOE) win the Ca |
-| 9 | 11.00 | 55.00 | Will the Bank of Russia increase the key rate by 25 bps  |
-| 10 | 10.60 | 53.00 | Will TIME release no 2026 Person of the Year shortlist? |
+| 1 | 54.00 | 270.00 | Will Greg Abel be TIME's CEO of the Year for 2026? |
+| 2 | 32.20 | 161.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
+| 3 | 27.80 | 139.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
+| 4 | 20.00 | 100.00 | Will TIME's Person of the Year for 2026 be a woman? |
+| 5 | 20.00 | 100.00 | Will "All I Want For Christmas Is You - Mariah Carey" be |
+| 6 | 20.00 | 100.00 | Next Israeli election called by June 30, 2027? |
+| 7 | 17.00 | 85.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
+| 8 | 14.20 | 71.00 | Will "Bad Day" be the top US Netflix movie this week? |
+| 9 | 14.00 | 70.00 | Will stavn have the most AWP kills at PGL Major Singapor |
+| 10 | 13.40 | 67.00 | Will Emir Zildžović be the next Serbian Minister of Fina |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-09T08:50:05Z`
+- ts: `2026-12-10T05:35:08Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
