@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-11T07:30:47Z
+# CLOB pulse — 2026-12-11T13:00:30Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 231  near-zero: 19
+- Scored: 250  competed: 236  near-zero: 14
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 14.6919%/day (gross)
+- Top-20 competed avg yield: 16.3929%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 24.12 | 120.62 | 200 | 425 | Will Mistral AI default before 2028? |
-| 2 | 19.12 | 95.58 | 200 | 615 | Will Perplexity default before 2028? |
-| 3 | 18.82 | 94.11 | 160 | 959 | Will between 186 and 187 Deputies vote “Yes” in Feijóo’s |
-| 4 | 17.81 | 89.06 | 200 | 694 | Will Runway default before 2028? |
-| 5 | 17.48 | 87.42 | 107 | 520 | Will December 2026 Core CPI YoY be 2.9%? |
-| 6 | 16.73 | 83.67 | 200 | 905 | Will Recursion default before 2028? |
-| 7 | 15.77 | 78.87 | 100 | 179 | Will Ra'am join the new Israeli government within 60 day |
-| 8 | 15.19 | 75.94 | 200 | 1335 | Will Midjourney default before 2028? |
-| 9 | 14.34 | 71.68 | 200 | 2033 | Will NVIDIA default before 2028? |
-| 10 | 13.88 | 69.42 | 200 | 983 | Will D. E. Shaw default before 2028? |
+| 1 | 46.78 | 233.89 | 286 | 352 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 2 | 30.99 | 154.96 | 174 | 442 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 3 | 27.14 | 135.71 | 200 | 1047 | Will G42 default before 2028? |
+| 4 | 25.90 | 129.49 | 400 | 1577 | Will Anthropic (ANT) 2027 revenue be above $140B? |
+| 5 | 25.84 | 129.22 | 143 | 232 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 6 | 14.84 | 74.18 | 200 | 1032 | Will Runway default before 2028? |
+| 7 | 14.07 | 70.36 | 94 | 227 | Will "Trinity: Season 1" be the top global Netflix show  |
+| 8 | 12.62 | 63.08 | 142 | 2750 | Will the average Ornn H200 rental price in December 2026 |
+| 9 | 12.35 | 61.75 | 111 | 474 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 10 | 11.82 | 59.11 | 200 | 1259 | Will Cohere default before 2028? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 60.00 | 300.00 | Will Kai Cenat's Marvel marathon peak viewers be between |
-| 2 | 33.40 | 167.00 | Will "The Murder of JonBenét Ramsey: Limited Series" be  |
-| 3 | 30.00 | 150.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 4 | 30.00 | 150.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 5 | 22.80 | 114.00 | Will the Ornn RTX 6000 Index be between $1.50 and $1.75  |
-| 6 | 20.00 | 100.00 | Will "All I Want For Christmas Is You - Mariah Carey" be |
-| 7 | 16.20 | 81.00 | Will MrBeast's next video get between 35 and 40 million  |
-| 8 | 16.00 | 80.00 | Will MrBeast's next video get between 90 and 100 million |
-| 9 | 14.80 | 74.00 | Will MrBeast's next video get at least 110 million views |
-| 10 | 14.00 | 70.00 | Will MrBeast's next video get at least 55 million views  |
+| 1 | 54.20 | 271.00 | Will Kai Cenat's Marvel marathon peak viewers be between |
+| 2 | 31.20 | 156.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
+| 3 | 28.80 | 144.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
+| 4 | 25.00 | 125.00 | Will Anthropic's valuation hit (HIGH) $1.75T by December |
+| 5 | 20.60 | 103.00 | Will "The Murder of JonBenét Ramsey: Limited Series" be  |
+| 6 | 19.80 | 99.00 | Will MrBeast's next video get at least 110 million views |
+| 7 | 14.60 | 73.00 | Will MrBeast's next video get between 40 and 45 million  |
+| 8 | 13.80 | 69.00 | Will MrBeast's next video get between 35 and 40 million  |
+| 9 | 13.20 | 66.00 | Will Progressive Netherlands (PRO) win the most seats in |
+| 10 | 12.80 | 64.00 | Will MrBeast's next video get between 100 and 110 millio |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-11T07:30:48Z`
+- ts: `2026-12-11T13:00:30Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
