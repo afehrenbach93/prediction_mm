@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-11T13:00:30Z
+# CLOB pulse — 2026-12-12T07:31:39Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 236  near-zero: 14
+- Scored: 250  competed: 237  near-zero: 13
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 16.3929%/day (gross)
+- Top-20 competed avg yield: 11.5637%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 46.78 | 233.89 | 286 | 352 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 2 | 30.99 | 154.96 | 174 | 442 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 3 | 27.14 | 135.71 | 200 | 1047 | Will G42 default before 2028? |
-| 4 | 25.90 | 129.49 | 400 | 1577 | Will Anthropic (ANT) 2027 revenue be above $140B? |
-| 5 | 25.84 | 129.22 | 143 | 232 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 6 | 14.84 | 74.18 | 200 | 1032 | Will Runway default before 2028? |
-| 7 | 14.07 | 70.36 | 94 | 227 | Will "Trinity: Season 1" be the top global Netflix show  |
-| 8 | 12.62 | 63.08 | 142 | 2750 | Will the average Ornn H200 rental price in December 2026 |
-| 9 | 12.35 | 61.75 | 111 | 474 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 10 | 11.82 | 59.11 | 200 | 1259 | Will Cohere default before 2028? |
+| 1 | 21.55 | 107.75 | 270 | 1073 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 2 | 18.85 | 94.24 | 100 | 73 | Will the total domestic gross for "The Hunger Games: Sun |
+| 3 | 18.27 | 91.35 | 142 | 791 | Will the average Ornn H200 rental price in December 2026 |
+| 4 | 14.37 | 71.86 | 124 | 733 | Will the median home value in Los Angeles Metro be less  |
+| 5 | 13.94 | 69.68 | 115 | 823 | Will 2 Fed rate hikes happen in 2027? |
+| 6 | 12.90 | 64.49 | 160 | 2366 | Iran full airspace closure by December 15, 2026? |
+| 7 | 11.88 | 59.38 | 222 | 1810 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 8 | 11.08 | 55.38 | 100 | 1047 | Cuban regime falls by June 30, 2027? |
+| 9 | 10.91 | 54.57 | 285 | 4577 | Will the average Ornn H200 rental price in December 2026 |
+| 10 | 9.99 | 49.94 | 160 | 1310 | US x Iran effective ceasefire continues through December |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 54.20 | 271.00 | Will Kai Cenat's Marvel marathon peak viewers be between |
-| 2 | 31.20 | 156.00 | Will MrBeast Gaming's next video get between 56 and 62 m |
-| 3 | 28.80 | 144.00 | Will MrBeast Gaming's next video get between 62 and 68 m |
-| 4 | 25.00 | 125.00 | Will Anthropic's valuation hit (HIGH) $1.75T by December |
-| 5 | 20.60 | 103.00 | Will "The Murder of JonBenét Ramsey: Limited Series" be  |
-| 6 | 19.80 | 99.00 | Will MrBeast's next video get at least 110 million views |
-| 7 | 14.60 | 73.00 | Will MrBeast's next video get between 40 and 45 million  |
-| 8 | 13.80 | 69.00 | Will MrBeast's next video get between 35 and 40 million  |
-| 9 | 13.20 | 66.00 | Will Progressive Netherlands (PRO) win the most seats in |
-| 10 | 12.80 | 64.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 1 | 80.00 | 400.00 | AI bubble burst in 2026? |
+| 2 | 24.20 | 121.00 | Will the median home value in the US be between $403,000 |
+| 3 | 20.00 | 100.00 | AI bubble burst by June 30, 2027? |
+| 4 | 17.60 | 88.00 | Will MrBeast's next video get between 80 and 90 million  |
+| 5 | 17.00 | 85.00 | Will MrBeast's next video get at least 110 million views |
+| 6 | 16.60 | 83.00 | Will the median home value in Miami be at least $870,000 |
+| 7 | 14.00 | 70.00 | Will MrBeast's next video get between 90 and 100 million |
+| 8 | 13.60 | 68.00 | Will "NITROUS - Don Toliver" be the Billboard 200 #1 alb |
+| 9 | 12.80 | 64.00 | Will the Ornn B200 Index be less than $8.00 on December  |
+| 10 | 12.00 | 60.00 | Russia x Ukraine prisoner exchange by December 15, 2026? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-11T13:00:30Z`
+- ts: `2026-12-12T07:31:39Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
