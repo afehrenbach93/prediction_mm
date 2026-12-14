@@ -1,39 +1,40 @@
-# CLOB pulse — 2026-12-13T11:00:15Z
+# CLOB pulse — 2026-12-14T05:30:39Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 244  near-zero: 6
+- Scored: 250  competed: 243  near-zero: 7
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 8.671%/day (gross)
+- Top-20 competed avg yield: 10.4089%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 24.11 | 120.55 | 150 | 170 | Will Kai Cenat's Marvel marathon peak viewers be between |
-| 2 | 19.87 | 99.34 | 100 | 70 | Dune vs. Doomsday: Higher Rotten Tomatoes score? |
-| 3 | 17.54 | 87.68 | 285 | 3186 | Will the average Ornn H200 rental price in December 2026 |
-| 4 | 15.03 | 75.14 | 150 | 1260 | Will Kai Cenat's Marvel marathon peak viewers be between |
-| 5 | 9.41 | 47.06 | 50 | 91 | Will Spider-Man die in Avengers: Doomsday? |
-| 6 | 7.87 | 39.35 | 54 | 348 | Democratic 2028 presidential odds 66-68% on December 18? |
-| 7 | 7.84 | 39.21 | 125 | 1436 | Will Anthropic's valuation hit (HIGH) $1.75T by December |
-| 8 | 7.78 | 38.89 | 112 | 604 | Will MrBeast's next video get at least 110 million views |
-| 9 | 7.30 | 36.51 | 125 | 2925 | US x Iran effective ceasefire continues through December |
-| 10 | 6.37 | 31.83 | 165 | 2544 | Howard Lutnick out as Secretary of Commerce by December  |
+| 1 | 33.29 | 166.43 | 285 | 1960 | Will the average Ornn H100 rental price in December 2026 |
+| 2 | 27.17 | 135.84 | 237 | 646 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 3 | 14.82 | 74.08 | 285 | 2552 | Will the average Ornn H200 rental price in December 2026 |
+| 4 | 13.43 | 67.13 | 119 | 724 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 5 | 10.10 | 50.50 | 85 | 886 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 6 | 9.58 | 47.88 | 50 | 87 | Next Claude Opus (5.6+) released by December 22, 2026? |
+| 7 | 9.23 | 46.17 | 50 | 130 | Will Physical Intelligence be acquired or acquihired bef |
+| 8 | 8.99 | 44.97 | 186 | 1372 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 9 | 8.69 | 43.44 | 85 | 1001 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 10 | 8.67 | 43.34 | 125 | 1266 | US x Iran effective ceasefire continues through December |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 14.00 | 70.00 | Will There be 230-249 HE Grenade Kills at PGL Major Sing |
-| 2 | 11.60 | 58.00 | Will "Slay the Spire 2" win Best Handheld Game at the 20 |
-| 3 | 10.80 | 54.00 | Will MrBeast's next video get between 90 and 100 million |
-| 4 | 10.40 | 52.00 | Will Europe's Solheim Cup team win the 2026 BBC Sports P |
-| 5 | 10.00 | 50.00 | Will NVIDIA close below its pre-Jensen return closing lo |
-| 6 | 10.00 | 50.00 | Cho Jung-tai announced resignation or removal by March 3 |
+| 1 | 25.60 | 128.00 | Will Mike Lawler be the next nominee for US Ambassador t |
+| 2 | 16.00 | 80.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
+| 3 | 12.80 | 64.00 | Will MrBeast's next video get between 90 and 100 million |
+| 4 | 11.20 | 56.00 | Will MrBeast's next video get between 70 and 80 million  |
+| 5 | 11.20 | 56.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 6 | 10.00 | 50.00 | Will NVIDIA close below its pre-Jensen return closing lo |
+| 7 | 10.00 | 50.00 | Will the Ethereum Volatility Index dip to 55 by December |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-13T11:00:15Z`
+- ts: `2026-12-14T05:30:39Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
