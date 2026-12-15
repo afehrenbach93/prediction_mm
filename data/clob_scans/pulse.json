@@ -1,135 +1,145 @@
 {
-  "ts": "2026-12-14T11:47:46Z",
+  "ts": "2026-12-15T11:54:48Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
   "scored_markets": 250,
-  "competed": 243,
-  "near_zero": 7,
+  "competed": 242,
+  "near_zero": 8,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 11.3993,
+  "top20_competed_avg_yield_pct": 10.2971,
   "top10_competed": [
-    {
-      "question": "Will Mike Lawler be the next nominee for US Ambassador to the UN?",
-      "slug": "will-mike-lawler-be-the-next-nominee-for-us-ambassador-to-the-un",
-      "daily_rate": 145.0,
-      "qual_notional": 140.4,
-      "est_daily": 127.127,
-      "yield_pct": 25.4254,
-      "mid": "0.54",
-      "near_zero": false
-    },
-    {
-      "question": "US x Iran effective ceasefire continues through December 18, 2026?",
-      "slug": "us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
-      "daily_rate": 125.0,
-      "qual_notional": 277.08,
-      "est_daily": 109.3626,
-      "yield_pct": 21.8725,
-      "mid": "0.605",
-      "near_zero": false
-    },
-    {
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 460m and 475m?",
-      "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-460m-and-475m-higher-brackets",
-      "daily_rate": 169.0,
-      "qual_notional": 1126.41,
-      "est_daily": 108.0323,
-      "yield_pct": 21.6065,
-      "mid": "0.14",
-      "near_zero": false
-    },
-    {
-      "question": "Will South African inflation be between 4.7% and 5.0% in 2026?",
-      "slug": "will-south-african-inflation-be-between-4pt7-and-5pt0-in-2026",
-      "daily_rate": 139.0,
-      "qual_notional": 427.87,
-      "est_daily": 90.6575,
-      "yield_pct": 18.1315,
-      "mid": "0.4975",
-      "near_zero": false
-    },
-    {
-      "question": "Will the median home value in the Chicago Metro be between $313,000 and $318,000",
-      "slug": "will-the-median-home-value-in-the-chicago-metro-be-between-313000-and-318000-on-december-31-2026",
-      "daily_rate": 115.0,
-      "qual_notional": 205.88,
-      "est_daily": 77.9827,
-      "yield_pct": 15.5965,
-      "mid": "0.43",
-      "near_zero": false
-    },
-    {
-      "question": "Will the median home value in the Chicago Metro be between $308,000 and $313,000",
-      "slug": "will-the-median-home-value-in-the-chicago-metro-be-between-308000-and-313000-on-december-31-2026",
-      "daily_rate": 56.0,
-      "qual_notional": 115.95,
-      "est_daily": 54.3437,
-      "yield_pct": 10.8687,
-      "mid": "0.233",
-      "near_zero": false
-    },
-    {
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
-      "slug": "b200-average-rental-price-in-december-2026-above-8pt80",
-      "daily_rate": 142.5,
-      "qual_notional": 1056.59,
-      "est_daily": 53.8488,
-      "yield_pct": 10.7698,
-      "mid": "0.175",
-      "near_zero": false
-    },
-    {
-      "question": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
-      "slug": "will-aleksandar-baucal-be-the-next-serbian-minister-of-foreign-affairs",
-      "daily_rate": 80.0,
-      "qual_notional": 402.22,
-      "est_daily": 52.6682,
-      "yield_pct": 10.5336,
-      "mid": "0.395",
-      "near_zero": false
-    },
-    {
-      "question": "Will Partido Popular (PP) win the Melilla assembly election?",
-      "slug": "will-partido-popular-pp-win-the-melilla-assembly-election",
-      "daily_rate": 52.0,
-      "qual_notional": 67.5,
-      "est_daily": 51.6479,
-      "yield_pct": 10.3296,
-      "mid": "0.675",
-      "near_zero": false
-    },
     {
       "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
       "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-400m-and-415m-higher-brackets",
-      "daily_rate": 123.0,
-      "qual_notional": 788.86,
-      "est_daily": 44.5413,
-      "yield_pct": 8.9083,
-      "mid": "0.1285",
+      "daily_rate": 206.0,
+      "qual_notional": 793.88,
+      "est_daily": 111.4972,
+      "yield_pct": 22.2994,
+      "mid": "0.1815",
+      "near_zero": false
+    },
+    {
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
+      "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-415m-and-430m-higher-brackets",
+      "daily_rate": 323.0,
+      "qual_notional": 1923.13,
+      "est_daily": 102.3699,
+      "yield_pct": 20.474,
+      "mid": "0.275",
+      "near_zero": false
+    },
+    {
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
+      "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-430m-and-445m-higher-brackets",
+      "daily_rate": 162.0,
+      "qual_notional": 572.48,
+      "est_daily": 96.0475,
+      "yield_pct": 19.2095,
+      "mid": "0.16",
+      "near_zero": false
+    },
+    {
+      "question": "Will MrBeast's next video get at least 110 million views on week 1?",
+      "slug": "will-mrbeasts-next-video-get-110m-views-on-week-1-20261210",
+      "daily_rate": 74.0,
+      "qual_notional": 244.69,
+      "est_daily": 60.2208,
+      "yield_pct": 12.0442,
+      "mid": "0.275",
+      "near_zero": false
+    },
+    {
+      "question": "Cuban regime falls by June 30, 2027?",
+      "slug": "cuban-regime-falls-by-june-30-2027",
+      "daily_rate": 200.0,
+      "qual_notional": 3513.16,
+      "est_daily": 56.5259,
+      "yield_pct": 11.3052,
+      "mid": "0.21",
+      "near_zero": false
+    },
+    {
+      "question": "Cuban regime falls by December 31, 2027?",
+      "slug": "cuban-regime-falls-by-december-31-2027",
+      "daily_rate": 200.0,
+      "qual_notional": 1415.32,
+      "est_daily": 54.5085,
+      "yield_pct": 10.9017,
+      "mid": "0.29",
+      "near_zero": false
+    },
+    {
+      "question": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
+      "slug": "will-dario-amodei-be-the-financial-times-person-of-the-year-for-2026",
+      "daily_rate": 107.0,
+      "qual_notional": 327.97,
+      "est_daily": 51.0337,
+      "yield_pct": 10.2067,
+      "mid": "0.445",
+      "near_zero": false
+    },
+    {
+      "question": "Will Spider-Man die in Avengers: Doomsday?",
+      "slug": "will-spider-man-die-in-avengers-doomsday-20260701214259199",
+      "daily_rate": 50.0,
+      "qual_notional": 130.45,
+      "est_daily": 49.055,
+      "yield_pct": 9.811,
+      "mid": "0.75",
+      "near_zero": false
+    },
+    {
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+      "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-445m-and-460m-higher-brackets",
+      "daily_rate": 162.0,
+      "qual_notional": 1576.15,
+      "est_daily": 48.2687,
+      "yield_pct": 9.6537,
+      "mid": "0.165",
+      "near_zero": false
+    },
+    {
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "slug": "will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets",
+      "daily_rate": 147.0,
+      "qual_notional": 1707.23,
+      "est_daily": 46.4044,
+      "yield_pct": 9.2809,
+      "mid": "0.151",
       "near_zero": false
     }
   ],
   "top10_near_zero": [
     {
-      "question": "Will MrBeast's next video get between 90 and 100 million views on week 1?",
-      "slug": "will-mrbeasts-next-video-get-90-100m-views-on-week-1-20261210",
-      "daily_rate": 68.0,
+      "question": "Will Hock Tan be TIME's CEO of the Year for 2026?",
+      "slug": "will-hock-tan-be-times-ceo-of-the-year-for-2026",
+      "daily_rate": 100.0,
       "qual_notional": 0.0,
-      "est_daily": 68.0,
-      "yield_pct": 13.6,
-      "mid": "0.3",
+      "est_daily": 100.0,
+      "yield_pct": 20.0,
+      "mid": "0.451",
       "near_zero": true
     },
     {
-      "question": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
-      "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
-      "daily_rate": 57.0,
+      "question": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
+      "slug": "will-mrbeasts-next-video-get-70-80m-views-on-week-1-20261210",
+      "daily_rate": 61.0,
       "qual_notional": 0.0,
-      "est_daily": 57.0,
-      "yield_pct": 11.4,
-      "mid": "0.74",
+      "est_daily": 61.0,
+      "yield_pct": 12.2,
+      "mid": "0.17",
+      "near_zero": true
+    },
+    {
+      "question": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 55m and 60m?",
+      "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-55m-and-60m",
+      "daily_rate": 60.0,
+      "qual_notional": 0.0,
+      "est_daily": 60.0,
+      "yield_pct": 12.0,
+      "mid": "0.325",
       "near_zero": true
     },
     {
@@ -139,47 +149,47 @@
       "qual_notional": 0.0,
       "est_daily": 57.0,
       "yield_pct": 11.4,
-      "mid": "0.47",
-      "near_zero": true
-    },
-    {
-      "question": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
-      "slug": "will-mrbeasts-next-video-get-70-80m-views-on-week-1-20261210",
-      "daily_rate": 55.0,
-      "qual_notional": 0.0,
-      "est_daily": 55.0,
-      "yield_pct": 11.0,
-      "mid": "0.23",
+      "mid": "0.25",
       "near_zero": true
     },
     {
       "question": "Will MrBeast's next video get between 80 and 90 million views on week 1?",
       "slug": "will-mrbeasts-next-video-get-80-90m-views-on-week-1-20261210",
-      "daily_rate": 52.0,
+      "daily_rate": 54.0,
       "qual_notional": 0.0,
-      "est_daily": 52.0,
-      "yield_pct": 10.4,
-      "mid": "0.245",
+      "est_daily": 54.0,
+      "yield_pct": 10.8,
+      "mid": "0.24",
       "near_zero": true
     },
     {
-      "question": "Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026?",
-      "slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-18-2026",
+      "question": "Next GPT Luna (6.1+) released by December 31, 2026?",
+      "slug": "next-gpt-luna-6pt1-released-by-december-31-2026",
       "daily_rate": 50.0,
       "qual_notional": 0.0,
       "est_daily": 50.0,
       "yield_pct": 10.0,
-      "mid": "0.43",
+      "mid": "0.475",
       "near_zero": true
     },
     {
-      "question": "Will the Ethereum Volatility Index dip to 55 by December 31?",
-      "slug": "will-the-ethereum-volatility-index-dip-to-55-by-december-31-2026",
+      "question": "Will \"Avengers: Doomsday\" score at least 70 on the Rotten Tomatoes Tomatometer?",
+      "slug": "will-avengers-doomsday-score-at-least-70-on-the-rotten-tomatoes-tomatometer-20261221",
       "daily_rate": 50.0,
       "qual_notional": 0.0,
       "est_daily": 50.0,
       "yield_pct": 10.0,
-      "mid": "0.474",
+      "mid": "0.4325",
+      "near_zero": true
+    },
+    {
+      "question": "Next Kimi K model (3.2+) released by December 31, 2026?",
+      "slug": "next-kimi-k-model-3pt2-released-by-december-31-2026",
+      "daily_rate": 50.0,
+      "qual_notional": 0.0,
+      "est_daily": 50.0,
+      "yield_pct": 10.0,
+      "mid": "0.525",
       "near_zero": true
     }
   ],
@@ -189,7 +199,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-12-14.csv"
+      "2026-12-15.csv"
     ]
   }
 }
