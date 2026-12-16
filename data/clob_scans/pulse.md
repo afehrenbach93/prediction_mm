@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-15T17:48:49Z
+# CLOB pulse — 2026-12-16T07:19:20Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 221  near-zero: 29
+- Scored: 250  competed: 235  near-zero: 15
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 15.9851%/day (gross)
+- Top-20 competed avg yield: 15.8848%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 71.15 | 355.75 | 400 | 508 | AI bubble burst in 2026? |
-| 2 | 25.91 | 129.53 | 231 | 577 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 3 | 20.22 | 101.08 | 200 | 566 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 4 | 19.85 | 99.26 | 277 | 973 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 5 | 18.19 | 90.94 | 125 | 709 | Will the Bank of Russia make no change to the key rate a |
-| 6 | 17.19 | 85.96 | 92 | 220 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 7 | 15.02 | 75.08 | 100 | 221 | Will "Final Fantasy VII Revelation" have a Metascore of  |
-| 8 | 14.86 | 74.31 | 100 | 339 | Will "Fable" have a Metascore of at least 75? |
-| 9 | 12.37 | 61.83 | 100 | 185 | Will Édouard Philippe win the most votes in a department |
-| 10 | 11.70 | 58.49 | 285 | 5001 | Will the average Ornn B200 rental price in December 2026 |
+| 1 | 46.59 | 232.96 | 323 | 525 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 2 | 46.50 | 232.51 | 585 | 1584 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
+| 3 | 30.88 | 154.42 | 271 | 267 | Will the total domestic gross for "Avengers: Doomsday" b |
+| 4 | 24.72 | 123.60 | 285 | 1968 | Will the average Ornn B200 rental price in December 2026 |
+| 5 | 17.60 | 87.98 | 100 | 204 | Taylor Swift pregnant by June 30, 2027? |
+| 6 | 14.28 | 71.41 | 100 | 104 | Bird flu (HPAI) confirmed in an Iowa commercial flock by |
+| 7 | 11.64 | 58.21 | 103 | 487 | Will the total domestic gross for "Avengers: Doomsday" b |
+| 8 | 11.57 | 57.85 | 66 | 149 | Will the total domestic gross for "Avengers: Doomsday" b |
+| 9 | 11.42 | 57.08 | 127 | 554 | Will the Bank of Canada make no change to the target for |
+| 10 | 11.19 | 55.93 | 63 | 201 | Will the total domestic gross for "Avengers: Doomsday" b |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 57.00 | 285.00 | Will the average Ornn B300 rental price in December 2026 |
-| 2 | 52.20 | 261.00 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 3 | 22.60 | 113.00 | Will Core PCE MoM be 0.2% in November? |
-| 4 | 20.00 | 100.00 | Will Marine Le Pen win the most votes in a department of |
-| 5 | 20.00 | 100.00 | Will Raphaël Glucksmann win the most votes in a departme |
-| 6 | 20.00 | 100.00 | Will David Lisnard win the most votes in a department of |
-| 7 | 20.00 | 100.00 | Will François Hollande win the most votes in a departmen |
-| 8 | 20.00 | 100.00 | Will "Fable" have a Metascore of at least 70? |
-| 9 | 20.00 | 100.00 | Will "Fable" have a Metascore of at least 80? |
-| 10 | 20.00 | 100.00 | Will "Final Fantasy VII Revelation" have a Metascore of  |
+| 1 | 20.20 | 101.00 | Will "Avengers: Doomsday" reach $1B domestic box office  |
+| 2 | 20.00 | 100.00 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
+| 3 | 16.80 | 84.00 | Will "Avengers: Doomsday" not reach $1B domestic box off |
+| 4 | 14.40 | 72.00 | Will MrBeast's next video get at least 110 million views |
+| 5 | 13.60 | 68.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 6 | 12.60 | 63.00 | Will "Last Christmas - Wham!" be the Billboard Hot 100 # |
+| 7 | 12.00 | 60.00 | Israel x Iran ceasefire continues through January 31, 20 |
+| 8 | 11.80 | 59.00 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined  |
+| 9 | 11.80 | 59.00 | Will MrBeast's next video get between 80 and 90 million  |
+| 10 | 11.40 | 57.00 | Will voter turnout in the first round of the 2026 Serbia |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-15T17:48:50Z`
+- ts: `2026-12-16T07:19:20Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
