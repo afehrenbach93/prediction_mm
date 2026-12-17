@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-16T22:32:28Z
+# CLOB pulse — 2026-12-17T04:04:18Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 234  near-zero: 16
+- Scored: 250  competed: 236  near-zero: 14
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 19.2375%/day (gross)
+- Top-20 competed avg yield: 8.417%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 50.53 | 252.66 | 362 | 508 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 2 | 50.05 | 250.27 | 285 | 328 | Will the average Ornn B200 rental price in December 2026 |
-| 3 | 21.65 | 108.26 | 111 | 197 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 4 | 21.19 | 105.93 | 416 | 1394 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 5 | 20.88 | 104.42 | 400 | 2144 | Will Anthropic (ANT) 2027 revenue be above $220B? |
-| 6 | 17.22 | 86.08 | 100 | 110 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
-| 7 | 16.49 | 82.47 | 100 | 539 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 8 | 16.21 | 81.04 | 100 | 73 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
-| 9 | 16.10 | 80.51 | 91 | 127 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 10 | 15.64 | 78.18 | 100 | 110 | Will "Zero A.D." gross at least $7.5M on its 2nd weekend |
+| 1 | 18.76 | 93.79 | 285 | 1915 | Will the average Ornn B300 rental price in December 2026 |
+| 2 | 16.90 | 84.51 | 285 | 2368 | Will the average Ornn B200 rental price in December 2026 |
+| 3 | 16.00 | 80.02 | 285 | 1220 | Will the average Ornn H200 rental price in December 2026 |
+| 4 | 11.51 | 57.56 | 285 | 2765 | Will the average Ornn B200 rental price in December 2026 |
+| 5 | 9.95 | 49.75 | 52 | 151 | Will "Sonic the Hedgehog 4" Opening Weekend Box Office b |
+| 6 | 8.98 | 44.89 | 100 | 3325 | Taylor Swift pregnant by June 30, 2027? |
+| 7 | 8.56 | 42.81 | 52 | 69 | Will "Ray Gunn" be the #2 global Netflix movie this week |
+| 8 | 8.22 | 41.11 | 285 | 2983 | Will the average Ornn H100 rental price in December 2026 |
+| 9 | 8.05 | 40.23 | 111 | 983 | P vs NP not solved by end of 2027? |
+| 10 | 7.83 | 39.13 | 75 | 700 | Will Anthropic's valuation hit (HIGH) $2.0T by December  |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 36.60 | 183.00 | Will "Avengers: Doomsday" Opening Weekend Box Office be  |
-| 2 | 31.60 | 158.00 | Will "Unaccustomed Earth: Season 1" be the top global Ne |
-| 3 | 22.20 | 111.00 | Will MrBeast's next video get between 70 and 80 million  |
-| 4 | 20.20 | 101.00 | Will "Jumanji: Open World" Opening Weekend Box Office be |
-| 5 | 20.00 | 100.00 | Will "Zero A.D." gross at least $6M on its 2nd weekend? |
-| 6 | 20.00 | 100.00 | Will "Zero A.D." gross at least $6.5M on its 2nd weekend |
-| 7 | 19.80 | 99.00 | Will MrBeast's next video get between 80 and 90 million  |
-| 8 | 15.00 | 75.00 | Will MrBeast's next video get between 60 and 70 million  |
-| 9 | 14.28 | 71.40 | Will the total domestic gross for "Avengers: Doomsday" b |
-| 10 | 13.40 | 67.00 | Will "Kung Fu Panda 3" be the top global Netflix movie t |
+| 1 | 31.20 | 156.00 | Will MrBeast's next video get between 60 and 70 million  |
+| 2 | 24.00 | 120.00 | Will MrBeast's next video get between 70 and 80 million  |
+| 3 | 20.00 | 100.00 | Will the Philippine Senate convict Sara Duterte? |
+| 4 | 20.00 | 100.00 | Trump vetoes Epstein Files Transparency Act II by Decemb |
+| 5 | 18.00 | 90.00 | Will the total domestic gross for "Dune: Part Three" be  |
+| 6 | 15.80 | 79.00 | Will Partido Popular (PP) win the Melilla assembly elect |
+| 7 | 14.20 | 71.00 | Will Jaume Collboni be the next Mayor of Barcelona? |
+| 8 | 14.00 | 70.00 | Will "Mr. Irrelevant" Opening Weekend Box Office be betw |
+| 9 | 13.60 | 68.00 | Will "Sonic the Hedgehog 4" Opening Weekend Box Office b |
+| 10 | 13.40 | 67.00 | Will Jean-Luc Mélenchon win the most votes in the first  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-16T22:32:28Z`
+- ts: `2026-12-17T04:04:18Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
