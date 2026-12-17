@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-17T04:04:18Z
+# CLOB pulse — 2026-12-17T19:37:27Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 236  near-zero: 14
+- Scored: 250  competed: 232  near-zero: 18
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 8.417%/day (gross)
+- Top-20 competed avg yield: 13.8875%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 18.76 | 93.79 | 285 | 1915 | Will the average Ornn B300 rental price in December 2026 |
-| 2 | 16.90 | 84.51 | 285 | 2368 | Will the average Ornn B200 rental price in December 2026 |
-| 3 | 16.00 | 80.02 | 285 | 1220 | Will the average Ornn H200 rental price in December 2026 |
-| 4 | 11.51 | 57.56 | 285 | 2765 | Will the average Ornn B200 rental price in December 2026 |
-| 5 | 9.95 | 49.75 | 52 | 151 | Will "Sonic the Hedgehog 4" Opening Weekend Box Office b |
-| 6 | 8.98 | 44.89 | 100 | 3325 | Taylor Swift pregnant by June 30, 2027? |
-| 7 | 8.56 | 42.81 | 52 | 69 | Will "Ray Gunn" be the #2 global Netflix movie this week |
-| 8 | 8.22 | 41.11 | 285 | 2983 | Will the average Ornn H100 rental price in December 2026 |
-| 9 | 8.05 | 40.23 | 111 | 983 | P vs NP not solved by end of 2027? |
-| 10 | 7.83 | 39.13 | 75 | 700 | Will Anthropic's valuation hit (HIGH) $2.0T by December  |
+| 1 | 22.84 | 114.19 | 140 | 148 | Will MrBeast's next video get between 60 and 70 million  |
+| 2 | 19.76 | 98.81 | 146 | 161 | Will the 10-year Japanese government bond yield on the l |
+| 3 | 19.04 | 95.18 | 100 | 230 | Will JD Vance say "China" or "Chinese" during his Americ |
+| 4 | 18.84 | 94.21 | 100 | 63 | Will JD Vance say "Israel" or "Israeli" during his Ameri |
+| 5 | 17.75 | 88.77 | 152 | 445 | Will "Bad Day" be the top global Netflix movie this week |
+| 6 | 15.93 | 79.67 | 100 | 118 | Will JD Vance say "Fraud" or "Fraudster" 2+ times during |
+| 7 | 15.84 | 79.22 | 100 | 140 | Will JD Vance say "Family" 10+ times during his AmericaF |
+| 8 | 15.61 | 78.05 | 100 | 165 | Will JD Vance say "Faith" 2+ times during his AmericaFes |
+| 9 | 14.31 | 71.54 | 100 | 669 | Will JD Vance say "American Dream" 5+ times during his A |
+| 10 | 13.93 | 69.67 | 100 | 137 | Will Alice Huang be federally charged by December 31, 20 |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 31.20 | 156.00 | Will MrBeast's next video get between 60 and 70 million  |
-| 2 | 24.00 | 120.00 | Will MrBeast's next video get between 70 and 80 million  |
-| 3 | 20.00 | 100.00 | Will the Philippine Senate convict Sara Duterte? |
-| 4 | 20.00 | 100.00 | Trump vetoes Epstein Files Transparency Act II by Decemb |
-| 5 | 18.00 | 90.00 | Will the total domestic gross for "Dune: Part Three" be  |
-| 6 | 15.80 | 79.00 | Will Partido Popular (PP) win the Melilla assembly elect |
-| 7 | 14.20 | 71.00 | Will Jaume Collboni be the next Mayor of Barcelona? |
-| 8 | 14.00 | 70.00 | Will "Mr. Irrelevant" Opening Weekend Box Office be betw |
-| 9 | 13.60 | 68.00 | Will "Sonic the Hedgehog 4" Opening Weekend Box Office b |
-| 10 | 13.40 | 67.00 | Will Jean-Luc Mélenchon win the most votes in the first  |
+| 1 | 32.00 | 160.00 | Will MrBeast's next video get between 70 and 80 million  |
+| 2 | 24.80 | 124.00 | Will the Bank of Russia make no change to the key rate a |
+| 3 | 22.40 | 112.00 | Will Mexico’s 2026 Annual Inflation be between 4.00% and |
+| 4 | 20.00 | 100.00 | Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial el |
+| 5 | 20.00 | 100.00 | Will "Big Walk" win Sit Back and Relax at the 2026 Steam |
+| 6 | 19.62 | 98.08 | Will JD Vance say "Catholic" or "Catholicism" during his |
+| 7 | 18.00 | 90.00 | Will "How to Fish" win Better With Friends at the 2026 S |
+| 8 | 15.60 | 78.00 | Will Mike Lawler be the next nominee for US Ambassador t |
+| 9 | 14.80 | 74.00 | Will the total domestic gross for "Dune: Part Three" be  |
+| 10 | 13.40 | 67.00 | Will Winston Peters be the next New Zealand Minister of  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-17T04:04:18Z`
+- ts: `2026-12-17T19:37:27Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
