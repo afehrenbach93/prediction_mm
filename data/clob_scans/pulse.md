@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-17T19:37:27Z
+# CLOB pulse — 2026-12-18T03:26:26Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 232  near-zero: 18
+- Scored: 250  competed: 205  near-zero: 45
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 13.8875%/day (gross)
+- Top-20 competed avg yield: 14.8636%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 22.84 | 114.19 | 140 | 148 | Will MrBeast's next video get between 60 and 70 million  |
-| 2 | 19.76 | 98.81 | 146 | 161 | Will the 10-year Japanese government bond yield on the l |
-| 3 | 19.04 | 95.18 | 100 | 230 | Will JD Vance say "China" or "Chinese" during his Americ |
-| 4 | 18.84 | 94.21 | 100 | 63 | Will JD Vance say "Israel" or "Israeli" during his Ameri |
-| 5 | 17.75 | 88.77 | 152 | 445 | Will "Bad Day" be the top global Netflix movie this week |
-| 6 | 15.93 | 79.67 | 100 | 118 | Will JD Vance say "Fraud" or "Fraudster" 2+ times during |
-| 7 | 15.84 | 79.22 | 100 | 140 | Will JD Vance say "Family" 10+ times during his AmericaF |
-| 8 | 15.61 | 78.05 | 100 | 165 | Will JD Vance say "Faith" 2+ times during his AmericaFes |
-| 9 | 14.31 | 71.54 | 100 | 669 | Will JD Vance say "American Dream" 5+ times during his A |
-| 10 | 13.93 | 69.67 | 100 | 137 | Will Alice Huang be federally charged by December 31, 20 |
+| 1 | 47.65 | 238.25 | 247 | 661 | Will Avengers: Doomsday have the best domestic opening w |
+| 2 | 22.07 | 110.34 | 115 | 509 | Will Mexico’s 2026 Annual Inflation be between 4.00% and |
+| 3 | 19.44 | 97.18 | 100 | 103 | Will Jean-Luc Mélenchon win the most votes in the first  |
+| 4 | 18.73 | 93.66 | 253 | 272 | Will Spider-Man: Brand New Day have the best domestic op |
+| 5 | 17.50 | 87.52 | 90 | 66 | Will Marine Le Pen win the most votes in the first round |
+| 6 | 17.06 | 85.32 | 117 | 473 | Will the total domestic gross for "Avengers: Doomsday" b |
+| 7 | 14.78 | 73.91 | 139 | 725 | Will the 10-year Japanese government bond yield on the l |
+| 8 | 13.71 | 68.54 | 133 | 567 | Will the US Section 232 tariff rate on Canadian primary  |
+| 9 | 13.44 | 67.18 | 100 | 899 | Bitcoin quantum-resistant upgrade activated by December  |
+| 10 | 12.86 | 64.31 | 75 | 291 | Will Anthropic's valuation hit (HIGH) $2.0T by December  |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 32.00 | 160.00 | Will MrBeast's next video get between 70 and 80 million  |
-| 2 | 24.80 | 124.00 | Will the Bank of Russia make no change to the key rate a |
-| 3 | 22.40 | 112.00 | Will Mexico’s 2026 Annual Inflation be between 4.00% and |
-| 4 | 20.00 | 100.00 | Will Yuji Kuroiwa win the 2027 Kanagawa gubernatorial el |
-| 5 | 20.00 | 100.00 | Will "Big Walk" win Sit Back and Relax at the 2026 Steam |
-| 6 | 19.62 | 98.08 | Will JD Vance say "Catholic" or "Catholicism" during his |
-| 7 | 18.00 | 90.00 | Will "How to Fish" win Better With Friends at the 2026 S |
-| 8 | 15.60 | 78.00 | Will Mike Lawler be the next nominee for US Ambassador t |
-| 9 | 14.80 | 74.00 | Will the total domestic gross for "Dune: Part Three" be  |
-| 10 | 13.40 | 67.00 | Will Winston Peters be the next New Zealand Minister of  |
+| 1 | 21.20 | 106.00 | Will the Bank of Korea make no change to the base rate a |
+| 2 | 20.80 | 104.00 | Margaret Qualley announced as next Bond girl? |
+| 3 | 18.80 | 94.00 | Will the Bank of Korea increase the base rate by 25 bps  |
+| 4 | 17.60 | 88.00 | Will David Lisnard win the most votes in the first round |
+| 5 | 17.20 | 86.00 | Will David Lisnard win the most votes in the first round |
+| 6 | 17.20 | 86.00 | Will David Lisnard win the most votes in the first round |
+| 7 | 16.80 | 84.00 | Will David Lisnard win the most votes in the first round |
+| 8 | 16.80 | 84.00 | Will David Lisnard win the most votes in the first round |
+| 9 | 16.40 | 82.00 | Will Marine Le Pen win the most votes in the first round |
+| 10 | 16.20 | 81.00 | Will David Lisnard win the most votes in the first round |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-17T19:37:27Z`
+- ts: `2026-12-18T03:26:26Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
