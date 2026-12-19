@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-19T03:21:00Z
+# CLOB pulse — 2026-12-19T19:01:40Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 236  near-zero: 14
+- Scored: 250  competed: 238  near-zero: 12
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 10.0348%/day (gross)
+- Top-20 competed avg yield: 6.2094%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 28.12 | 140.59 | 240 | 877 | Will Spider-Man: Brand New Day have the best domestic op |
-| 2 | 16.42 | 82.09 | 91 | 92 | Will MrBeast Gaming's next video get between 17 and 19 m |
-| 3 | 13.16 | 65.79 | 285 | 2337 | Will the average Ornn B200 rental price in December 2026 |
-| 4 | 12.73 | 63.67 | 100 | 615 | Will Marine Le Pen win the most votes in the first round |
-| 5 | 11.70 | 58.49 | 78 | 184 | Will India’s Unemployment Rate increase in December? |
-| 6 | 10.59 | 52.94 | 85 | 315 | Will UK annual inflation be between 3.2% and 3.4% in Dec |
-| 7 | 8.99 | 44.93 | 87 | 412 | Will the Bank of Korea increase the base rate by 25 bps  |
-| 8 | 8.92 | 44.62 | 100 | 498 | Teyonah Parris as Monica Rambeau? |
-| 9 | 8.75 | 43.75 | 52 | 337 | Will the average Ornn H100 rental price in February 2027 |
-| 10 | 8.65 | 43.27 | 105 | 632 | Will Canada's annual inflation increase by ≤2.2% in Dece |
+| 1 | 9.32 | 46.58 | 285 | 2422 | Will the average Ornn B200 rental price in December 2026 |
+| 2 | 8.03 | 40.17 | 66 | 368 | Will "Ultimate Christmas - Bing Crosby" be the Billboard |
+| 3 | 7.91 | 39.55 | 50 | 333 | Will Anthropic's valuation hit (HIGH) $2.5T by December  |
+| 4 | 7.91 | 39.53 | 52 | 97 | Will MrBeast Gaming's next video get between 45 and 50 m |
+| 5 | 7.28 | 36.38 | 90 | 1056 | US x Iran effective ceasefire continues through January  |
+| 6 | 6.89 | 34.43 | 100 | 1247 | Teyonah Parris as Monica Rambeau? |
+| 7 | 6.88 | 34.38 | 52 | 442 | Will Marine Le Pen win the most votes in the first round |
+| 8 | 6.65 | 33.25 | 65 | 2062 | Will Marine Le Pen win the most votes in the first round |
+| 9 | 6.26 | 31.28 | 285 | 7220 | Will the average Ornn B300 rental price in December 2026 |
+| 10 | 6.12 | 30.59 | 50 | 426 | Will IREN default before 2028? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 23.35 | 116.77 | Will Canada's monthly inflation be -0.4% or higher in De |
-| 2 | 17.20 | 86.00 | Will David Lisnard win the most votes in the first round |
-| 3 | 15.00 | 75.00 | Will Marine Le Pen win the most votes in the first round |
-| 4 | 14.00 | 70.00 | Will India’s Unemployment Rate decrease in December? |
-| 5 | 12.40 | 62.00 | Will David Lisnard win the most votes in the first round |
-| 6 | 11.80 | 59.00 | Will Spider-Man: Brand New Day have the 2nd best domesti |
-| 7 | 11.40 | 57.00 | Will "Big Walk" win Sit Back and Relax at the 2026 Steam |
-| 8 | 11.20 | 56.00 | Will Israel pass a two-or-more-year national budget by M |
-| 9 | 10.80 | 54.00 | Will David Lisnard win the most votes in the first round |
-| 10 | 10.80 | 54.00 | Will "Ultimate Christmas - Bing Crosby" be the Billboard |
+| 1 | 16.20 | 81.00 | Will Marine Le Pen win the most votes in the first round |
+| 2 | 12.69 | 63.43 | Will the Ornn H200 Index be between $5.50 and $6.00 on D |
+| 3 | 12.60 | 63.00 | Will 2026 rank between 7th and 9th among the highest dom |
+| 4 | 12.40 | 62.00 | Will David Lisnard win the most votes in the first round |
+| 5 | 12.20 | 61.00 | Will Japan Q4 GDP growth (annualized) be between 1.6% an |
+| 6 | 12.20 | 61.00 | Will MrBeast Gaming's next video get between 19 and 21 m |
+| 7 | 11.60 | 58.00 | Will the Ornn H200 Index be between $5.00 and $5.50 on D |
+| 8 | 11.20 | 56.00 | Will "Raising the Cannons: Season 1" be the #2 US Netfli |
+| 9 | 10.40 | 52.00 | Will Marine Le Pen win the most votes in the first round |
+| 10 | 10.40 | 52.00 | Will MrBeast Gaming's next video get between 21 and 23 m |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-19T03:21:00Z`
+- ts: `2026-12-19T19:01:41Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
