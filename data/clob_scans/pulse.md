@@ -1,42 +1,43 @@
-# CLOB pulse — 2026-12-18T19:36:05Z
+# CLOB pulse — 2026-12-19T03:21:00Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 241  near-zero: 9
+- Scored: 250  competed: 236  near-zero: 14
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 14.7242%/day (gross)
+- Top-20 competed avg yield: 10.0348%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 53.43 | 267.13 | 268 | 118 | Will Spider-Man: Brand New Day have the best domestic op |
-| 2 | 42.63 | 213.13 | 232 | 88 | Will Avengers: Doomsday have the best domestic opening w |
-| 3 | 17.20 | 86.01 | 325 | 2375 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
-| 4 | 14.21 | 71.07 | 75 | 351 | Will Anthropic's valuation hit (HIGH) $2.0T by December  |
-| 5 | 13.59 | 67.94 | 85 | 181 | Will the median home value in the US be less than $403,0 |
-| 6 | 13.27 | 66.37 | 100 | 180 | Will "The Liberation" score 85 or higher on the Rotten T |
-| 7 | 12.60 | 62.99 | 100 | 337 | Will "The Liberation" score 80 or higher on the Rotten T |
-| 8 | 11.36 | 56.81 | 120 | 487 | Will Canada's GDP growth rate MoM in October 2026 be bet |
-| 9 | 11.23 | 56.16 | 62 | 106 | Will Canada's GDP growth rate MoM in October 2026 be bet |
-| 10 | 11.06 | 55.33 | 100 | 381 | Will "The Liberation" score 82 or higher on the Rotten T |
+| 1 | 28.12 | 140.59 | 240 | 877 | Will Spider-Man: Brand New Day have the best domestic op |
+| 2 | 16.42 | 82.09 | 91 | 92 | Will MrBeast Gaming's next video get between 17 and 19 m |
+| 3 | 13.16 | 65.79 | 285 | 2337 | Will the average Ornn B200 rental price in December 2026 |
+| 4 | 12.73 | 63.67 | 100 | 615 | Will Marine Le Pen win the most votes in the first round |
+| 5 | 11.70 | 58.49 | 78 | 184 | Will India’s Unemployment Rate increase in December? |
+| 6 | 10.59 | 52.94 | 85 | 315 | Will UK annual inflation be between 3.2% and 3.4% in Dec |
+| 7 | 8.99 | 44.93 | 87 | 412 | Will the Bank of Korea increase the base rate by 25 bps  |
+| 8 | 8.92 | 44.62 | 100 | 498 | Teyonah Parris as Monica Rambeau? |
+| 9 | 8.75 | 43.75 | 52 | 337 | Will the average Ornn H100 rental price in February 2027 |
+| 10 | 8.65 | 43.27 | 105 | 632 | Will Canada's annual inflation increase by ≤2.2% in Dece |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 24.40 | 122.00 | Will the Bank of Israel make no change to the Bank of Is |
-| 2 | 20.00 | 100.00 | Bitcoin quantum-resistant upgrade activated by June 30,  |
-| 3 | 13.90 | 69.48 | Will MrBeast Gaming's next video get 25 million or more  |
-| 4 | 11.40 | 57.00 | Will Israel pass a two-or-more-year national budget by M |
-| 5 | 10.50 | 52.50 | Will the average Ornn B300 rental price in June 2027 be  |
-| 6 | 10.36 | 51.81 | Will David Lisnard win the most votes in the first round |
-| 7 | 10.20 | 51.00 | Will David Lisnard win the most votes in the first round |
-| 8 | 10.00 | 50.00 | Next Claude Sonnet (5.6+) released by December 21, 2026? |
-| 9 | 10.00 | 50.00 | Will the U.S. invade Iran by December 31, 2027? |
+| 1 | 23.35 | 116.77 | Will Canada's monthly inflation be -0.4% or higher in De |
+| 2 | 17.20 | 86.00 | Will David Lisnard win the most votes in the first round |
+| 3 | 15.00 | 75.00 | Will Marine Le Pen win the most votes in the first round |
+| 4 | 14.00 | 70.00 | Will India’s Unemployment Rate decrease in December? |
+| 5 | 12.40 | 62.00 | Will David Lisnard win the most votes in the first round |
+| 6 | 11.80 | 59.00 | Will Spider-Man: Brand New Day have the 2nd best domesti |
+| 7 | 11.40 | 57.00 | Will "Big Walk" win Sit Back and Relax at the 2026 Steam |
+| 8 | 11.20 | 56.00 | Will Israel pass a two-or-more-year national budget by M |
+| 9 | 10.80 | 54.00 | Will David Lisnard win the most votes in the first round |
+| 10 | 10.80 | 54.00 | Will "Ultimate Christmas - Bing Crosby" be the Billboard |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-18T19:36:05Z`
+- ts: `2026-12-19T03:21:00Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
