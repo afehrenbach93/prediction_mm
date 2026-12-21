@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-21T03:23:11Z
+# CLOB pulse — 2026-12-21T22:27:01Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 235  near-zero: 15
+- Scored: 250  competed: 236  near-zero: 14
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 6.4371%/day (gross)
+- Top-20 competed avg yield: 12.4464%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 13.56 | 67.82 | 86 | 140 | Will the Bank of Israel decrease the Bank of Israel Inte |
-| 2 | 13.25 | 66.24 | 73 | 74 | Will the U.K.’s September 2026–November 2026 unemploymen |
-| 3 | 8.93 | 44.65 | 68 | 629 | Will Donald Trump post 60-79 Truth Social posts from Dec |
-| 4 | 8.56 | 42.80 | 114 | 770 | Will the Bank of Israel make no change to the Bank of Is |
-| 5 | 7.81 | 39.04 | 56 | 309 | Will no company have an AI model hit 1550 on Chatbot Are |
-| 6 | 7.73 | 38.66 | 84 | 436 | Will Japan Q4 GDP growth (annualized) be between 0.0% an |
-| 7 | 7.08 | 35.41 | 50 | 286 | Will Satoshi move any Bitcoin by June 30, 2027? |
-| 8 | 6.89 | 34.47 | 63 | 330 | Will Argentina's monthly inflation in December 2026 be b |
-| 9 | 6.80 | 34.01 | 50 | 508 | Will Satoshi move any Bitcoin by December 31, 2027? |
-| 10 | 6.00 | 29.98 | 50 | 417 | Will Avengers: Doomsday have the best domestic opening w |
+| 1 | 27.90 | 139.52 | 142 | 379 | Will the average Ornn B300 rental price in January 2027  |
+| 2 | 21.76 | 108.82 | 310 | 1246 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
+| 3 | 17.36 | 86.79 | 142 | 428 | Will the average Ornn H200 rental price in January 2027  |
+| 4 | 14.79 | 73.93 | 100 | 220 | Will "Avengers: Doomsday" gross at least $130M on its 2n |
+| 5 | 14.47 | 72.35 | 121 | 366 | Will MrBeast Gaming's next video get between 45 and 50 m |
+| 6 | 14.19 | 70.93 | 100 | 237 | Will "Dune: Part Three" gross at least $40M on its 2nd w |
+| 7 | 13.08 | 65.42 | 285 | 2369 | Will the average Ornn B200 rental price in December 2026 |
+| 8 | 12.77 | 63.87 | 100 | 897 | Will "Dune: Part Three" gross at least $45M on its 2nd w |
+| 9 | 11.88 | 59.42 | 285 | 2828 | Will the average Ornn B300 rental price in December 2026 |
+| 10 | 11.75 | 58.75 | 190 | 834 | Will Jugoslav Gašić be the next Prime Minister of Serbia |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 18.60 | 93.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
-| 2 | 16.80 | 84.00 | Will Marine Le Pen win the most votes in the first round |
-| 3 | 14.60 | 73.00 | Will Mike Lawler be the next nominee for US Ambassador t |
-| 4 | 13.60 | 68.00 | Will the U.K.’s September 2026–November 2026 unemploymen |
-| 5 | 13.20 | 66.00 | Will Donald Trump post 80-99 Truth Social posts from Dec |
-| 6 | 13.00 | 65.00 | Will Marine Le Pen win the most votes in the first round |
-| 7 | 12.20 | 61.00 | Will Marine Le Pen win the most votes in the first round |
-| 8 | 11.40 | 57.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
-| 9 | 11.40 | 57.00 | Will "Slay the Spire 2" win Best Handheld Game at the 20 |
-| 10 | 11.00 | 55.00 | Will Miguel Tellado be the next Spanish Minister of the  |
+| 1 | 20.00 | 100.00 | Will "Avengers: Doomsday" gross at least $190M on its 2n |
+| 2 | 17.19 | 85.95 | Will "Dune: Part Three" gross at least $50M on its 2nd w |
+| 3 | 17.09 | 85.46 | Will "Avengers: Doomsday" gross at least $170M on its 2n |
+| 4 | 16.06 | 80.30 | Will Jean-Luc Mélenchon win the most votes in the first  |
+| 5 | 15.80 | 79.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
+| 6 | 13.87 | 69.36 | Will Jean-Luc Mélenchon win the most votes in the first  |
+| 7 | 12.80 | 64.00 | Will David Lisnard win the most votes in the first round |
+| 8 | 12.35 | 61.77 | Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0 |
+| 9 | 12.20 | 61.00 | Will "Ultimate Christmas - Bing Crosby" be the Billboard |
+| 10 | 11.40 | 57.00 | Will "Slay the Spire 2" win Best Handheld Game at the 20 |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-21T03:23:11Z`
+- ts: `2026-12-21T22:27:02Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
