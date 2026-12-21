@@ -1,42 +1,43 @@
-# CLOB pulse — 2026-12-20T19:09:52Z
+# CLOB pulse — 2026-12-21T03:23:11Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 241  near-zero: 9
+- Scored: 250  competed: 235  near-zero: 15
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 7.4799%/day (gross)
+- Top-20 competed avg yield: 6.4371%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 14.62 | 73.10 | 80 | 102 | Will MrBeast Gaming's next video get between 45 and 50 m |
-| 2 | 13.21 | 66.03 | 79 | 119 | Will JOLTS Job Openings be at least 8.0M in November? |
-| 3 | 11.57 | 57.84 | 103 | 372 | Will Argentina's monthly inflation in December 2026 be b |
-| 4 | 9.99 | 49.94 | 100 | 1420 | Anthropic announces its own chip before 2028? |
-| 5 | 9.74 | 48.72 | 50 | 189 | US-Canada deal to cut Section 338 tariffs by December 30 |
-| 6 | 9.26 | 46.32 | 89 | 380 | Will Marine Le Pen win the most votes in the first round |
-| 7 | 8.58 | 42.88 | 50 | 253 | Next Muse Spark (1.4+) released by December 31, 2026? |
-| 8 | 8.43 | 42.13 | 50 | 196 | Will Spider-Man: Brand New Day have the best domestic op |
-| 9 | 6.93 | 34.67 | 59 | 875 | Will Emir Zildžović be the next Serbian Minister of Fina |
-| 10 | 6.31 | 31.55 | 55 | 381 | Will Jean-Luc Mélenchon win the most votes in the first  |
+| 1 | 13.56 | 67.82 | 86 | 140 | Will the Bank of Israel decrease the Bank of Israel Inte |
+| 2 | 13.25 | 66.24 | 73 | 74 | Will the U.K.’s September 2026–November 2026 unemploymen |
+| 3 | 8.93 | 44.65 | 68 | 629 | Will Donald Trump post 60-79 Truth Social posts from Dec |
+| 4 | 8.56 | 42.80 | 114 | 770 | Will the Bank of Israel make no change to the Bank of Is |
+| 5 | 7.81 | 39.04 | 56 | 309 | Will no company have an AI model hit 1550 on Chatbot Are |
+| 6 | 7.73 | 38.66 | 84 | 436 | Will Japan Q4 GDP growth (annualized) be between 0.0% an |
+| 7 | 7.08 | 35.41 | 50 | 286 | Will Satoshi move any Bitcoin by June 30, 2027? |
+| 8 | 6.89 | 34.47 | 63 | 330 | Will Argentina's monthly inflation in December 2026 be b |
+| 9 | 6.80 | 34.01 | 50 | 508 | Will Satoshi move any Bitcoin by December 31, 2027? |
+| 10 | 6.00 | 29.98 | 50 | 417 | Will Avengers: Doomsday have the best domestic opening w |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 22.00 | 110.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
-| 2 | 17.00 | 85.00 | Will David Lisnard win the most votes in the first round |
-| 3 | 12.00 | 60.00 | Will Mike Lawler be the next nominee for US Ambassador t |
-| 4 | 11.20 | 56.00 | Will Jean-Luc Mélenchon win the most votes in the first  |
-| 5 | 10.60 | 53.00 | Will 2026 rank between 10th and 12th among the highest d |
-| 6 | 10.60 | 53.00 | Will the Reserve Bank of New Zealand make no change to t |
-| 7 | 10.60 | 53.00 | Democratic 2028 presidential odds 66-68% on December 25? |
-| 8 | 10.20 | 51.00 | Will David Lisnard win the most votes in the first round |
-| 9 | 10.00 | 50.00 | Will Avengers: Doomsday have the best domestic opening w |
+| 1 | 18.60 | 93.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
+| 2 | 16.80 | 84.00 | Will Marine Le Pen win the most votes in the first round |
+| 3 | 14.60 | 73.00 | Will Mike Lawler be the next nominee for US Ambassador t |
+| 4 | 13.60 | 68.00 | Will the U.K.’s September 2026–November 2026 unemploymen |
+| 5 | 13.20 | 66.00 | Will Donald Trump post 80-99 Truth Social posts from Dec |
+| 6 | 13.00 | 65.00 | Will Marine Le Pen win the most votes in the first round |
+| 7 | 12.20 | 61.00 | Will Marine Le Pen win the most votes in the first round |
+| 8 | 11.40 | 57.00 | Will Aleksandar Baucal be the next Serbian Minister of F |
+| 9 | 11.40 | 57.00 | Will "Slay the Spire 2" win Best Handheld Game at the 20 |
+| 10 | 11.00 | 55.00 | Will Miguel Tellado be the next Spanish Minister of the  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-20T19:09:52Z`
+- ts: `2026-12-21T03:23:11Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
