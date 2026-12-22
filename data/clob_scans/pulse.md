@@ -1,43 +1,43 @@
-# CLOB pulse — 2026-12-22T04:59:43Z
+# CLOB pulse — 2026-12-22T20:44:13Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 236  near-zero: 14
+- Scored: 250  competed: 228  near-zero: 22
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 12.2866%/day (gross)
+- Top-20 competed avg yield: 11.5709%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 18.53 | 92.65 | 100 | 122 | Liu Guoliang purged by June 30, 2027? |
-| 2 | 15.91 | 79.54 | 100 | 345 | Daniel Ortega out as leader of Nicaragua by March 31, 20 |
-| 3 | 15.66 | 78.32 | 409 | 3712 | Will Dejan Šoškić be the next Prime Minister of Serbia? |
-| 4 | 15.40 | 77.02 | 100 | 271 | Liu Guoliang purged by December 31, 2027? |
-| 5 | 15.25 | 76.23 | 100 | 972 | Italy Election: PD & M5S Run in Same Coalition? |
-| 6 | 15.20 | 76.02 | 100 | 158 | Liu Guoliang purged by March 31, 2027? |
-| 7 | 14.27 | 71.35 | 285 | 2631 | Will the average Ornn B200 rental price in December 2026 |
-| 8 | 13.88 | 69.42 | 100 | 195 | Daniel Ortega out as leader of Nicaragua by December 31, |
-| 9 | 13.88 | 69.39 | 100 | 246 | Daniel Ortega out as leader of Nicaragua by September 30 |
-| 10 | 13.32 | 66.60 | 74 | 52 | Will Édouard Philippe win the most votes in the first ro |
+| 1 | 33.74 | 168.70 | 200 | 80 | Will Anthropic's market cap hit $3T before 2028? |
+| 2 | 20.60 | 103.00 | 285 | 1938 | Will the average Ornn H100 rental price in December 2026 |
+| 3 | 15.17 | 75.87 | 100 | 124 | Will Jensen Huang say "Alpamayo" during his CES 2027 key |
+| 4 | 14.63 | 73.16 | 83 | 107 | Will Ognjen Pribićević be the next Serbian Minister of F |
+| 5 | 13.51 | 67.57 | 84 | 144 | Will MrBeast Gaming's next video get between 45 and 50 m |
+| 6 | 12.22 | 61.12 | 200 | 1465 | Will Trump veto the chip export bill? |
+| 7 | 12.16 | 60.80 | 150 | 2238 | Cloudflare warning revealed as an elliptic-curve weaknes |
+| 8 | 11.57 | 57.87 | 100 | 277 | Will "Avengers: Doomsday" gross at least $150M on its 2n |
+| 9 | 10.73 | 53.63 | 100 | 1696 | Will 4 Jensen Huang affairs be reported by December 31? |
+| 10 | 10.56 | 52.79 | 250 | 2135 | Will Spider-Man: Brand New Day have the best domestic op |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 80.00 | 400.00 | Will the Starship for SpaceX Starship Flight Test 16 ach |
-| 2 | 21.80 | 109.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
-| 3 | 20.00 | 100.00 | Will "Avengers: Doomsday" gross at least $190M on its 2n |
-| 4 | 15.55 | 77.73 | Will Jordan Bardella win the most votes in the first rou |
-| 5 | 14.66 | 73.31 | Will Jordan Bardella win the most votes in the first rou |
-| 6 | 13.80 | 69.00 | Will Sitiveni Rabuka be the next Prime Minister of Fiji? |
-| 7 | 13.49 | 67.44 | Will Jean-Luc Mélenchon win the most votes in the first  |
-| 8 | 13.33 | 66.63 | Will Édouard Philippe win the most votes in the first ro |
-| 9 | 12.68 | 63.38 | Will Jordan Bardella win the most votes in the first rou |
-| 10 | 12.60 | 63.00 | Will David Lisnard win the most votes in the first round |
+| 1 | 23.20 | 116.00 | Will MrBeast Gaming's next video get between 40 and 45 m |
+| 2 | 20.00 | 100.00 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
+| 3 | 20.00 | 100.00 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
+| 4 | 20.00 | 100.00 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
+| 5 | 20.00 | 100.00 | Will "The Hunger Games: Sunrise on the Reaping" gross at |
+| 6 | 20.00 | 100.00 | Will Jensen Huang say "AI" or "Artificial Intelligence"  |
+| 7 | 20.00 | 100.00 | Will Jensen Huang say "Robot", "Robotic" or "Robotics" 1 |
+| 8 | 20.00 | 100.00 | Will Jensen Huang say "Vera Rubin" 3+ times during his C |
+| 9 | 20.00 | 100.00 | Will Jensen Huang say "Open Source", "Open Model" or "Op |
+| 10 | 20.00 | 100.00 | Will Jensen Huang say "Nemotron" 3+ times during his CES |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-22T04:59:43Z`
+- ts: `2026-12-22T20:44:13Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
