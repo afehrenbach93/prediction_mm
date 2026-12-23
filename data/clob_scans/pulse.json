@@ -1,215 +1,215 @@
 {
-  "ts": "2026-12-22T20:44:13Z",
+  "ts": "2026-12-23T04:14:31Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
   "scored_markets": 250,
-  "competed": 228,
-  "near_zero": 22,
+  "competed": 239,
+  "near_zero": 11,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 11.5709,
+  "top20_competed_avg_yield_pct": 10.5905,
   "top10_competed": [
-    {
-      "question": "Will Anthropic's market cap hit $3T before 2028?",
-      "slug": "will-anthropics-market-cap-hit-3t-before-2028",
-      "daily_rate": 200.0,
-      "qual_notional": 80.0,
-      "est_daily": 168.6963,
-      "yield_pct": 33.7393,
-      "mid": "0.5",
-      "near_zero": false
-    },
     {
       "question": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
       "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
       "daily_rate": 285.0,
-      "qual_notional": 1937.77,
-      "est_daily": 103.0004,
-      "yield_pct": 20.6001,
-      "mid": "0.485",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-      "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
-      "qual_notional": 123.76,
-      "est_daily": 75.8671,
-      "yield_pct": 15.1734,
-      "mid": "0.68",
-      "near_zero": false
-    },
-    {
-      "question": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
-      "slug": "will-ognjen-pribicevic-be-the-next-serbian-minister-of-foreign-affairs",
-      "daily_rate": 83.0,
-      "qual_notional": 107.28,
-      "est_daily": 73.1557,
-      "yield_pct": 14.6311,
-      "mid": "0.565",
-      "near_zero": false
-    },
-    {
-      "question": "Will MrBeast Gaming's next video get between 45 and 50 million views in week 1?",
-      "slug": "will-mrbeast-gamings-next-video-get-between-45-and-50-million-views-in-week-1-20261218",
-      "daily_rate": 84.0,
-      "qual_notional": 144.45,
-      "est_daily": 67.5726,
-      "yield_pct": 13.5145,
-      "mid": "0.215",
+      "qual_notional": 1225.52,
+      "est_daily": 124.9108,
+      "yield_pct": 24.9822,
+      "mid": "0.505",
       "near_zero": false
     },
     {
       "question": "Will Trump veto the chip export bill?",
       "slug": "will-trump-veto-the-chip-export-bill",
       "daily_rate": 200.0,
-      "qual_notional": 1464.6,
-      "est_daily": 61.1183,
-      "yield_pct": 12.2237,
-      "mid": "0.175",
+      "qual_notional": 596.45,
+      "est_daily": 96.0122,
+      "yield_pct": 19.2024,
+      "mid": "0.525",
       "near_zero": false
     },
     {
-      "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-      "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
-      "daily_rate": 150.0,
-      "qual_notional": 2238.49,
-      "est_daily": 60.8022,
-      "yield_pct": 12.1604,
-      "mid": "0.665",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+      "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
+      "daily_rate": 285.0,
+      "qual_notional": 3426.18,
+      "est_daily": 95.2214,
+      "yield_pct": 19.0443,
+      "mid": "0.59",
       "near_zero": false
-    },
-    {
-      "question": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?",
-      "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-60",
-      "daily_rate": 100.0,
-      "qual_notional": 277.18,
-      "est_daily": 57.8659,
-      "yield_pct": 11.5732,
-      "mid": "0.33",
-      "near_zero": false
-    },
-    {
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
-      "daily_rate": 100.0,
-      "qual_notional": 1696.08,
-      "est_daily": 53.6306,
-      "yield_pct": 10.7261,
-      "mid": "0.56",
-      "near_zero": false
-    },
-    {
-      "question": "Will Spider-Man: Brand New Day have the best domestic opening week in 2026?",
-      "slug": "will-spider-man-brand-new-day-have-the-best-domestic-opening-week-in-2026",
-      "daily_rate": 250.0,
-      "qual_notional": 2134.79,
-      "est_daily": 52.7869,
-      "yield_pct": 10.5574,
-      "mid": "0.1405",
-      "near_zero": false
-    }
-  ],
-  "top10_near_zero": [
-    {
-      "question": "Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?",
-      "slug": "will-mrbeast-gamings-next-video-get-between-40-and-45-million-views-in-week-1-20261218",
-      "daily_rate": 116.0,
-      "qual_notional": 0.0,
-      "est_daily": 116.0,
-      "yield_pct": 23.2,
-      "mid": "0.721",
-      "near_zero": true
-    },
-    {
-      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5M on its 6th we",
-      "slug": "the-hunger-games-sunrise-on-the-reaping-6th-weekend-box-office-threshold-50",
-      "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.73",
-      "near_zero": true
-    },
-    {
-      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $4.5M on its 6th ",
-      "slug": "the-hunger-games-sunrise-on-the-reaping-6th-weekend-box-office-threshold-45",
-      "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.845",
-      "near_zero": true
     },
     {
       "question": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5.5M on its 6th ",
       "slug": "the-hunger-games-sunrise-on-the-reaping-6th-weekend-box-office-threshold-55",
       "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.225",
-      "near_zero": true
+      "qual_notional": 63.36,
+      "est_daily": 91.8151,
+      "yield_pct": 18.363,
+      "mid": "0.44",
+      "near_zero": false
     },
     {
-      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $6M on its 6th we",
-      "slug": "the-hunger-games-sunrise-on-the-reaping-6th-weekend-box-office-threshold-60",
+      "question": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5M on its 6th we",
+      "slug": "the-hunger-games-sunrise-on-the-reaping-6th-weekend-box-office-threshold-50",
+      "daily_rate": 100.0,
+      "qual_notional": 178.1,
+      "est_daily": 84.262,
+      "yield_pct": 16.8524,
+      "mid": "0.685",
+      "near_zero": false
+    },
+    {
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
+      "daily_rate": 285.0,
+      "qual_notional": 1197.77,
+      "est_daily": 75.382,
+      "yield_pct": 15.0764,
+      "mid": "0.565",
+      "near_zero": false
+    },
+    {
+      "question": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
+      "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102",
+      "daily_rate": 63.0,
+      "qual_notional": 92.69,
+      "est_daily": 56.7968,
+      "yield_pct": 11.3594,
+      "mid": "0.515",
+      "near_zero": false
+    },
+    {
+      "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.2% and 0.0%?",
+      "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt2-and-0pt0",
+      "daily_rate": 99.0,
+      "qual_notional": 481.47,
+      "est_daily": 55.048,
+      "yield_pct": 11.0096,
+      "mid": "0.405",
+      "near_zero": false
+    },
+    {
+      "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0.1% and 0.3%?",
+      "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-0pt1-and-0pt3",
+      "daily_rate": 60.0,
+      "qual_notional": 201.7,
+      "est_daily": 44.7092,
+      "yield_pct": 8.9418,
+      "mid": "0.275",
+      "near_zero": false
+    },
+    {
+      "question": "Will OpenAI\u2019s valuation be between $850B and $1.00T at the end of December 2026?",
+      "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
+      "daily_rate": 52.0,
+      "qual_notional": 704.56,
+      "est_daily": 37.8387,
+      "yield_pct": 7.5677,
+      "mid": "0.6005",
+      "near_zero": false
+    }
+  ],
+  "top10_near_zero": [
+    {
+      "question": "Will Ellie Cohanim be the next nominee for US Ambassador to the UN?",
+      "slug": "will-ellie-cohanim-be-the-next-nominee-for-us-ambassador-to-the-un",
       "daily_rate": 100.0,
       "qual_notional": 0.0,
       "est_daily": 100.0,
       "yield_pct": 20.0,
-      "mid": "0.13",
+      "mid": "0.52",
       "near_zero": true
     },
     {
-      "question": "Will Jensen Huang say \"AI\" or \"Artificial Intelligence\" 30+ times during his CES",
-      "slug": "will-jensen-huang-say-ai-or-artificial-intelligence-30-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
+      "question": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?",
+      "slug": "will-emir-zildzovic-be-the-next-serbian-minister-of-finance",
+      "daily_rate": 98.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
+      "est_daily": 98.0,
+      "yield_pct": 19.6,
+      "mid": "0.565",
+      "near_zero": true
+    },
+    {
+      "question": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
+      "slug": "will-ognjen-pribicevic-be-the-next-serbian-minister-of-foreign-affairs",
+      "daily_rate": 87.0,
+      "qual_notional": 0.0,
+      "est_daily": 87.0,
+      "yield_pct": 17.4,
+      "mid": "0.49",
+      "near_zero": true
+    },
+    {
+      "question": "Will Ant\u00f3nio Guterres be the interim UN Secretary-General?",
+      "slug": "will-antonio-guterres-be-the-interim-un-secretary-general",
+      "daily_rate": 76.0,
+      "qual_notional": 0.0,
+      "est_daily": 76.0,
+      "yield_pct": 15.2,
+      "mid": "0.2765",
+      "near_zero": true
+    },
+    {
+      "question": "Cloudflare warning revealed as an RSA weakness by March 31?",
+      "slug": "cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31",
+      "daily_rate": 65.0,
+      "qual_notional": 0.0,
+      "est_daily": 65.0,
+      "yield_pct": 13.0,
+      "mid": "0.577",
+      "near_zero": true
+    },
+    {
+      "question": "Will Trump not sign the chip export bill by January 8?",
+      "slug": "will-trump-not-sign-the-chip-export-bill-by-january-8",
+      "daily_rate": 62.0,
+      "qual_notional": 0.0,
+      "est_daily": 62.0,
+      "yield_pct": 12.4,
+      "mid": "0.49",
+      "near_zero": true
+    },
+    {
+      "question": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French",
+      "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-la-reunion",
+      "daily_rate": 61.0,
+      "qual_notional": 0.0,
+      "est_daily": 61.0,
+      "yield_pct": 12.2,
       "mid": "0.72",
       "near_zero": true
     },
     {
-      "question": "Will Jensen Huang say \"Robot\", \"Robotic\" or \"Robotics\" 10+ times during his CES ",
-      "slug": "will-jensen-huang-say-robot-or-robotic-or-robotics-10-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
+      "question": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?",
+      "slug": "will-slay-the-spire-2-win-best-handheld-game-steam-awards-20270102",
+      "daily_rate": 58.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.83",
+      "est_daily": 58.0,
+      "yield_pct": 11.6,
+      "mid": "0.52",
       "near_zero": true
     },
     {
-      "question": "Will Jensen Huang say \"Vera Rubin\" 3+ times during his CES 2027 keynote?",
-      "slug": "will-jensen-huang-say-vera-rubin-3-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
+      "question": "Will SpaceX have between 100-119 launches in 2027?",
+      "slug": "will-spacex-have-between-100-119-launches-in-2027",
+      "daily_rate": 54.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.47",
+      "est_daily": 54.0,
+      "yield_pct": 10.8,
+      "mid": "0.475",
       "near_zero": true
     },
     {
-      "question": "Will Jensen Huang say \"Open Source\", \"Open Model\" or \"Open Weight\" 5+ times duri",
-      "slug": "will-jensen-huang-say-open-source-or-open-model-or-open-weight-5-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
+      "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French pres",
+      "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-maine-et-loire",
+      "daily_rate": 52.0,
       "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.515",
-      "near_zero": true
-    },
-    {
-      "question": "Will Jensen Huang say \"Nemotron\" 3+ times during his CES 2027 keynote?",
-      "slug": "will-jensen-huang-say-nemotron-3-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
-      "qual_notional": 0.0,
-      "est_daily": 100.0,
-      "yield_pct": 20.0,
-      "mid": "0.615",
+      "est_daily": 52.0,
+      "yield_pct": 10.4,
+      "mid": "0.54",
       "near_zero": true
     }
   ],
@@ -219,7 +219,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-12-22.csv"
+      "2026-12-23.csv"
     ]
   }
 }
