@@ -1,39 +1,37 @@
-# CLOB pulse — 2026-12-25T20:27:50Z
+# CLOB pulse — 2026-12-26T03:59:27Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 244  near-zero: 6
+- Scored: 250  competed: 246  near-zero: 4
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 11.3579%/day (gross)
+- Top-20 competed avg yield: 14.3492%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 49.31 | 246.53 | 1000 | 14022 | US strike on Cuba by December 31? |
-| 2 | 19.91 | 99.56 | 285 | 924 | Will the average Ornn H200 rental price in December 2026 |
-| 3 | 14.62 | 73.12 | 285 | 1846 | Will the average Ornn H100 rental price in December 2026 |
-| 4 | 12.80 | 64.00 | 81 | 288 | Will South Korea’s 2026 Annual Inflation be between 2.4% |
-| 5 | 12.24 | 61.18 | 64 | 310 | Will Elon Musk’s net worth be between $900B and $1.00T o |
-| 6 | 11.04 | 55.20 | 75 | 276 | US x Cuba military clash in 2026? |
-| 7 | 10.05 | 50.26 | 100 | 934 | Will the Houthis successfully target shipping by Decembe |
-| 8 | 9.65 | 48.25 | 285 | 2061 | Will the average Ornn B300 rental price in December 2026 |
-| 9 | 9.59 | 47.93 | 59 | 420 | Will the Ornn H100 Index be between $2.75 and $3.00 on D |
-| 10 | 9.06 | 45.31 | 75 | 273 | Ex-Cuba leader Raul Castro in US custody by December 31, |
+| 1 | 31.60 | 158.00 | 200 | 157 | Will Sheikh Hasina return to Bangladesh by December 31? |
+| 2 | 25.86 | 129.28 | 4000 | 15670 | US strike on Cuba by December 31? |
+| 3 | 24.16 | 120.80 | 150 | 469 | Miguel Díaz-Canel out as leader of Cuba by December 31? |
+| 4 | 21.88 | 109.42 | 125 | 504 | Ex-Cuba leader Raul Castro in US custody by June 30, 202 |
+| 5 | 20.81 | 104.06 | 200 | 1073 | Ex-Cuba leader Raul Castro in US custody by March 31, 20 |
+| 6 | 13.42 | 67.10 | 285 | 1880 | Will the average Ornn B300 rental price in December 2026 |
+| 7 | 13.37 | 66.87 | 150 | 3350 | Cuban regime falls by December 31, 2027? |
+| 8 | 13.33 | 66.64 | 100 | 642 | Will OpenAI IPO by March 31 2027? |
+| 9 | 13.24 | 66.21 | 77 | 100 | Will Canada’s December 2026 unemployment rate be 6.4%? |
+| 10 | 12.16 | 60.78 | 100 | 374 | Cuba leader Miguel Diaz-Canel in US custody by December  |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 16.60 | 83.00 | Will the Ornn H200 Index be less than $4.50 on December  |
-| 2 | 14.60 | 73.00 | Will JOLTS Job Openings be below 7.4M in November? |
-| 3 | 14.40 | 72.00 | Will Annalisa represent Italy at Eurovision 2027? |
-| 4 | 13.00 | 65.00 | Will MrBeast's next video get between 80 and 90 million  |
-| 5 | 11.00 | 55.00 | Will MrBeast's next video get between 70 and 80 million  |
-| 6 | 10.60 | 53.00 | Will MrBeast's next video get between 60 and 70 million  |
+| 1 | 20.00 | 100.00 | Will Marine Le Pen win the most votes in the first round |
+| 2 | 15.00 | 75.00 | US x Cuba military clash in 2026? |
+| 3 | 12.40 | 62.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 4 | 12.36 | 61.80 | Will MrBeast's next video get between 80 and 90 million  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-25T20:27:50Z`
+- ts: `2026-12-26T03:59:27Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
