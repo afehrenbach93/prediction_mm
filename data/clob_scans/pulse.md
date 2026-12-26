@@ -1,37 +1,36 @@
-# CLOB pulse — 2026-12-26T03:59:27Z
+# CLOB pulse — 2026-12-26T19:19:24Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 246  near-zero: 4
+- Scored: 250  competed: 247  near-zero: 3
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 14.3492%/day (gross)
+- Top-20 competed avg yield: 12.5336%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 31.60 | 158.00 | 200 | 157 | Will Sheikh Hasina return to Bangladesh by December 31? |
-| 2 | 25.86 | 129.28 | 4000 | 15670 | US strike on Cuba by December 31? |
-| 3 | 24.16 | 120.80 | 150 | 469 | Miguel Díaz-Canel out as leader of Cuba by December 31? |
-| 4 | 21.88 | 109.42 | 125 | 504 | Ex-Cuba leader Raul Castro in US custody by June 30, 202 |
-| 5 | 20.81 | 104.06 | 200 | 1073 | Ex-Cuba leader Raul Castro in US custody by March 31, 20 |
-| 6 | 13.42 | 67.10 | 285 | 1880 | Will the average Ornn B300 rental price in December 2026 |
-| 7 | 13.37 | 66.87 | 150 | 3350 | Cuban regime falls by December 31, 2027? |
-| 8 | 13.33 | 66.64 | 100 | 642 | Will OpenAI IPO by March 31 2027? |
-| 9 | 13.24 | 66.21 | 77 | 100 | Will Canada’s December 2026 unemployment rate be 6.4%? |
-| 10 | 12.16 | 60.78 | 100 | 374 | Cuba leader Miguel Diaz-Canel in US custody by December  |
+| 1 | 40.58 | 202.88 | 285 | 521 | Will the average Ornn H100 rental price in December 2026 |
+| 2 | 18.13 | 90.63 | 100 | 213 | Will Sheikh Hasina return to Bangladesh by December 31? |
+| 3 | 17.15 | 85.73 | 113 | 231 | Will the Bank of Korea make no change to the base rate a |
+| 4 | 15.81 | 79.06 | 80 | 1615 | Will Manchester City be relegated from the 2026-27 Premi |
+| 5 | 14.13 | 70.67 | 300 | 2279 | Cuba leader Miguel Diaz-Canel in US custody by March 31, |
+| 6 | 12.33 | 61.65 | 200 | 2264 | Ex-Cuba leader Raul Castro in US custody by March 31, 20 |
+| 7 | 11.83 | 59.16 | 200 | 1308 | Cuba leader Miguel Diaz-Canel in US custody by June 30,  |
+| 8 | 11.60 | 58.01 | 4000 | 40063 | US strike on Cuba by December 31? |
+| 9 | 11.12 | 55.60 | 142 | 1434 | Will the average Ornn H200 rental price in January 2027  |
+| 10 | 10.77 | 53.83 | 91 | 657 | Will Marine Le Pen win the most votes in the first round |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 20.00 | 100.00 | Will Marine Le Pen win the most votes in the first round |
+| 1 | 18.60 | 93.00 | Will MrBeast's next video get between 80 and 90 million  |
 | 2 | 15.00 | 75.00 | US x Cuba military clash in 2026? |
-| 3 | 12.40 | 62.00 | Will MrBeast's next video get between 100 and 110 millio |
-| 4 | 12.36 | 61.80 | Will MrBeast's next video get between 80 and 90 million  |
+| 3 | 15.00 | 75.00 | Will MrBeast's next video get between 35 and 40 million  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-26T03:59:27Z`
+- ts: `2026-12-26T19:19:24Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
