@@ -1,37 +1,37 @@
-# CLOB pulse — 2026-12-27T19:30:37Z
+# CLOB pulse — 2026-12-28T04:04:37Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
 - Scored: 250  competed: 246  near-zero: 4
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 10.3343%/day (gross)
+- Top-20 competed avg yield: 11.623%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 39.44 | 197.19 | 200 | 148 | Will Sheikh Hasina return to Bangladesh by December 31? |
-| 2 | 17.40 | 86.99 | 285 | 2123 | Will the average Ornn H200 rental price in December 2026 |
-| 3 | 15.17 | 75.83 | 100 | 221 | Will Sheikh Hasina return to Bangladesh by March 31, 202 |
-| 4 | 13.82 | 69.09 | 106 | 450 | Will the Ornn H100 Index be between $2.50 and $2.75 on D |
-| 5 | 12.90 | 64.49 | 100 | 1202 | Will the Houthis successfully target shipping by Decembe |
-| 6 | 11.82 | 59.09 | 100 | 633 | Will Jensen Huang say "Alpamayo" during his CES 2027 key |
-| 7 | 9.71 | 48.55 | 76 | 187 | Will MrBeast's next video get at least 110 million views |
-| 8 | 9.33 | 46.67 | 100 | 1257 | Cuba leader Miguel Diaz-Canel in US custody by December  |
-| 9 | 8.78 | 43.92 | 100 | 234 | Will Jensen Huang say "AI" or "Artificial Intelligence"  |
-| 10 | 8.20 | 40.99 | 200 | 3181 | Cuba leader Miguel Diaz-Canel in US custody by June 30,  |
+| 1 | 23.56 | 117.79 | 285 | 463 | Will the average Ornn H200 rental price in December 2026 |
+| 2 | 15.40 | 77.00 | 200 | 894 | Will Sheikh Hasina return to Bangladesh by December 31? |
+| 3 | 14.63 | 73.13 | 4000 | 187627 | US strike on Cuba by December 31? |
+| 4 | 14.26 | 71.30 | 75 | 125 | US x Cuba military clash in 2026? |
+| 5 | 12.90 | 64.51 | 65 | 151 | Will MrBeast's next video get between 30 and 35 million  |
+| 6 | 12.62 | 63.12 | 116 | 489 | Will Mexico’s December unemployment rate be between 2.6% |
+| 7 | 11.90 | 59.52 | 142 | 852 | Will the average Ornn H100 rental price in January 2027  |
+| 8 | 11.61 | 58.04 | 74 | 257 | Will UMich Consumer Sentiment be between 55.0 and 57.9 i |
+| 9 | 11.55 | 57.74 | 60 | 333 | Will Frank Ocean release a new song in 2026? |
+| 10 | 11.40 | 56.99 | 58 | 68 | Will MrBeast's next video get between 35 and 40 million  |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 13.80 | 69.00 | Will MrBeast's next video get between 80 and 90 million  |
-| 2 | 13.00 | 65.00 | Will MrBeast's next video get between 50 and 55 million  |
-| 3 | 11.80 | 59.00 | Will MrBeast's next video get between 70 and 80 million  |
-| 4 | 11.60 | 58.00 | Will MrBeast's next video get between 90 and 100 million |
+| 1 | 15.80 | 79.00 | Will MrBeast's next video get between 80 and 90 million  |
+| 2 | 13.60 | 68.00 | Will MrBeast's next video get between 90 and 100 million |
+| 3 | 12.20 | 61.00 | Will MrBeast's next video get between 50 and 55 million  |
+| 4 | 11.60 | 58.00 | Will MrBeast's next video get between 45 and 50 million  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-27T19:30:37Z`
+- ts: `2026-12-28T04:04:37Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a

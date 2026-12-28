@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T19:30:37Z",
+  "ts": "2026-12-28T04:04:37Z",
   "domain": "https://clob.polymarket.com",
   "budget_usd": 500.0,
   "snapshot_days": 3,
@@ -8,106 +8,106 @@
   "near_zero": 4,
   "pilot_universe": 0,
   "pilot_provisional": 0,
-  "top20_competed_avg_yield_pct": 10.3343,
+  "top20_competed_avg_yield_pct": 11.623,
   "top10_competed": [
-    {
-      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
-      "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
-      "daily_rate": 200.0,
-      "qual_notional": 148.33,
-      "est_daily": 197.1915,
-      "yield_pct": 39.4383,
-      "mid": "0.355",
-      "near_zero": false
-    },
     {
       "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
       "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
       "daily_rate": 285.0,
-      "qual_notional": 2122.88,
-      "est_daily": 86.9902,
-      "yield_pct": 17.398,
+      "qual_notional": 462.94,
+      "est_daily": 117.7889,
+      "yield_pct": 23.5578,
+      "mid": "0.2725",
+      "near_zero": false
+    },
+    {
+      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
+      "daily_rate": 200.0,
+      "qual_notional": 893.7,
+      "est_daily": 77.001,
+      "yield_pct": 15.4002,
+      "mid": "0.43",
+      "near_zero": false
+    },
+    {
+      "question": "US strike on Cuba by December 31?",
+      "slug": "us-strike-on-cuba-by-december-31",
+      "daily_rate": 4000.0,
+      "qual_notional": 187626.58,
+      "est_daily": 73.1271,
+      "yield_pct": 14.6254,
+      "mid": "0.113",
+      "near_zero": false
+    },
+    {
+      "question": "US x Cuba military clash in 2026?",
+      "slug": "us-x-cuba-military-clash-in-2026",
+      "daily_rate": 75.0,
+      "qual_notional": 124.75,
+      "est_daily": 71.3041,
+      "yield_pct": 14.2608,
+      "mid": "0.1375",
+      "near_zero": false
+    },
+    {
+      "question": "Will MrBeast's next video get between 30 and 35 million views on day 1?",
+      "slug": "will-mrbeasts-next-video-get-30-35m-views-on-day-1-20261223",
+      "daily_rate": 65.0,
+      "qual_notional": 151.39,
+      "est_daily": 64.5121,
+      "yield_pct": 12.9024,
+      "mid": "0.19",
+      "near_zero": false
+    },
+    {
+      "question": "Will Mexico\u2019s December unemployment rate be between 2.6% and 2.7%?",
+      "slug": "will-mexicos-december-unemployment-rate-be-between-2pt6-and-2pt7",
+      "daily_rate": 116.0,
+      "qual_notional": 488.96,
+      "est_daily": 63.1234,
+      "yield_pct": 12.6247,
+      "mid": "0.545",
+      "near_zero": false
+    },
+    {
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+      "slug": "h100-average-rental-price-in-january-2027-above-2pt70",
+      "daily_rate": 142.5,
+      "qual_notional": 852.27,
+      "est_daily": 59.5212,
+      "yield_pct": 11.9042,
+      "mid": "0.475",
+      "near_zero": false
+    },
+    {
+      "question": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
+      "slug": "will-umich-consumer-sentiment-be-between-55pt0-and-57pt9-in-january",
+      "daily_rate": 74.0,
+      "qual_notional": 256.94,
+      "est_daily": 58.0388,
+      "yield_pct": 11.6078,
+      "mid": "0.31",
+      "near_zero": false
+    },
+    {
+      "question": "Will Frank Ocean release a new song in 2026?",
+      "slug": "will-frank-ocean-release-a-new-song-in-2026",
+      "daily_rate": 60.0,
+      "qual_notional": 332.96,
+      "est_daily": 57.7365,
+      "yield_pct": 11.5473,
       "mid": "0.16",
       "near_zero": false
     },
     {
-      "question": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
-      "slug": "will-sheikh-hasina-return-to-bangladesh-by-march-31",
-      "daily_rate": 100.0,
-      "qual_notional": 221.09,
-      "est_daily": 75.8254,
-      "yield_pct": 15.1651,
-      "mid": "0.425",
-      "near_zero": false
-    },
-    {
-      "question": "Will the Ornn H100 Index be between $2.50 and $2.75 on December 31, 2026?",
-      "slug": "will-the-ornn-h100-index-be-between-2pt50-and-2pt75-on-december-31-2026",
-      "daily_rate": 106.0,
-      "qual_notional": 450.49,
-      "est_daily": 69.0873,
-      "yield_pct": 13.8175,
-      "mid": "0.425",
-      "near_zero": false
-    },
-    {
-      "question": "Will the Houthis successfully target shipping by December 31, 2026?",
-      "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
-      "daily_rate": 100.0,
-      "qual_notional": 1201.77,
-      "est_daily": 64.4901,
-      "yield_pct": 12.898,
-      "mid": "0.86",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
-      "slug": "will-jensen-huang-say-alpamayo-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
-      "qual_notional": 632.96,
-      "est_daily": 59.091,
-      "yield_pct": 11.8182,
-      "mid": "0.46",
-      "near_zero": false
-    },
-    {
-      "question": "Will MrBeast's next video get at least 110 million views on week 1?",
-      "slug": "will-mrbeasts-next-video-get-110m-views-on-week-1-20261223",
-      "daily_rate": 76.0,
-      "qual_notional": 186.82,
-      "est_daily": 48.552,
-      "yield_pct": 9.7104,
-      "mid": "0.265",
-      "near_zero": false
-    },
-    {
-      "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31, 2027?",
-      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31-2027",
-      "daily_rate": 100.0,
-      "qual_notional": 1257.29,
-      "est_daily": 46.669,
-      "yield_pct": 9.3338,
-      "mid": "0.295",
-      "near_zero": false
-    },
-    {
-      "question": "Will Jensen Huang say \"AI\" or \"Artificial Intelligence\" 30+ times during his CES",
-      "slug": "will-jensen-huang-say-ai-or-artificial-intelligence-30-times-during-his-ces-2027-keynote",
-      "daily_rate": 100.0,
-      "qual_notional": 233.63,
-      "est_daily": 43.9221,
-      "yield_pct": 8.7844,
-      "mid": "0.565",
-      "near_zero": false
-    },
-    {
-      "question": "Cuba leader Miguel Diaz-Canel in US custody by June 30, 2027?",
-      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30-2027",
-      "daily_rate": 200.0,
-      "qual_notional": 3181.35,
-      "est_daily": 40.9884,
-      "yield_pct": 8.1977,
-      "mid": "0.265",
+      "question": "Will MrBeast's next video get between 35 and 40 million views on day 1?",
+      "slug": "will-mrbeasts-next-video-get-35-40m-views-on-day-1-20261223",
+      "daily_rate": 58.0,
+      "qual_notional": 67.5,
+      "est_daily": 56.9869,
+      "yield_pct": 11.3974,
+      "mid": "0.225",
       "near_zero": false
     }
   ],
@@ -115,41 +115,41 @@
     {
       "question": "Will MrBeast's next video get between 80 and 90 million views on week 1?",
       "slug": "will-mrbeasts-next-video-get-80-90m-views-on-week-1-20261223",
-      "daily_rate": 69.0,
+      "daily_rate": 79.0,
       "qual_notional": 0.0,
-      "est_daily": 69.0,
-      "yield_pct": 13.8,
-      "mid": "0.365",
-      "near_zero": true
-    },
-    {
-      "question": "Will MrBeast's next video get between 50 and 55 million views on day 1?",
-      "slug": "will-mrbeasts-next-video-get-50-55m-views-on-day-1-20261223",
-      "daily_rate": 65.0,
-      "qual_notional": 0.0,
-      "est_daily": 65.0,
-      "yield_pct": 13.0,
-      "mid": "0.16",
-      "near_zero": true
-    },
-    {
-      "question": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
-      "slug": "will-mrbeasts-next-video-get-70-80m-views-on-week-1-20261223",
-      "daily_rate": 59.0,
-      "qual_notional": 0.0,
-      "est_daily": 59.0,
-      "yield_pct": 11.8,
-      "mid": "0.345",
+      "est_daily": 79.0,
+      "yield_pct": 15.8,
+      "mid": "0.475",
       "near_zero": true
     },
     {
       "question": "Will MrBeast's next video get between 90 and 100 million views on week 1?",
       "slug": "will-mrbeasts-next-video-get-90-100m-views-on-week-1-20261223",
+      "daily_rate": 68.0,
+      "qual_notional": 0.0,
+      "est_daily": 68.0,
+      "yield_pct": 13.6,
+      "mid": "0.265",
+      "near_zero": true
+    },
+    {
+      "question": "Will MrBeast's next video get between 50 and 55 million views on day 1?",
+      "slug": "will-mrbeasts-next-video-get-50-55m-views-on-day-1-20261223",
+      "daily_rate": 61.0,
+      "qual_notional": 0.0,
+      "est_daily": 61.0,
+      "yield_pct": 12.2,
+      "mid": "0.465",
+      "near_zero": true
+    },
+    {
+      "question": "Will MrBeast's next video get between 45 and 50 million views on day 1?",
+      "slug": "will-mrbeasts-next-video-get-45-50m-views-on-day-1-20261223",
       "daily_rate": 58.0,
       "qual_notional": 0.0,
       "est_daily": 58.0,
       "yield_pct": 11.6,
-      "mid": "0.18",
+      "mid": "0.35",
       "near_zero": true
     }
   ],
@@ -159,7 +159,7 @@
     "day_csvs": [
       "2026-07-19.csv",
       "2026-07-20.csv",
-      "2026-12-27.csv"
+      "2026-12-28.csv"
     ]
   }
 }
