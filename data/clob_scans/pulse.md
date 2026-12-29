@@ -1,38 +1,35 @@
-# CLOB pulse — 2026-12-29T00:07:57Z
+# CLOB pulse — 2026-12-29T05:26:20Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 245  near-zero: 5
+- Scored: 250  competed: 248  near-zero: 2
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 20.4421%/day (gross)
+- Top-20 competed avg yield: 14.1283%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 83.55 | 417.77 | 1000 | 1219 | US x Cuba effective ceasefire continues through January  |
-| 2 | 35.55 | 177.76 | 200 | 95 | U.S. aircraft carrier enters SOUTHCOM by January 31, 202 |
-| 3 | 30.30 | 151.48 | 200 | 454 | Cuba declares state of emergency by January 31? |
-| 4 | 29.95 | 149.76 | 1000 | 4031 | US x Cuba effective ceasefire continues through January  |
-| 5 | 27.96 | 139.78 | 200 | 213 | Congress passes Cuba War Powers Resolution by January 31 |
-| 6 | 17.65 | 88.23 | 200 | 450 | Congress passes Cuba War Powers Resolution by March 31,  |
-| 7 | 17.53 | 87.63 | 100 | 131 | Paul Rudd as Ant-Man? |
-| 8 | 15.59 | 77.95 | 100 | 208 | Jeremy Renner as Hawkeye? |
-| 9 | 15.58 | 77.92 | 100 | 255 | Tom Hardy as Venom? |
-| 10 | 14.89 | 74.47 | 111 | 579 | Will no one dissent the June Fed decision? |
+| 1 | 60.25 | 301.26 | 1000 | 2762 | US x Cuba effective ceasefire continues through January  |
+| 2 | 59.94 | 299.72 | 1000 | 2322 | US x Cuba effective ceasefire continues through January  |
+| 3 | 18.09 | 90.46 | 200 | 702 | Cuba declares state of emergency by January 31? |
+| 4 | 12.93 | 64.67 | 71 | 256 | Will Apple be the largest company by market cap end of F |
+| 5 | 11.50 | 57.50 | 64 | 291 | Will one person dissent the June Fed decision? |
+| 6 | 10.43 | 52.17 | 100 | 621 | Will Anthropic's valuation hit (HIGH) $2.25T by December |
+| 7 | 10.42 | 52.08 | 70 | 324 | Will Navajo Stirling fight Magomed Ankalaev next? |
+| 8 | 9.55 | 47.76 | 113 | 779 | Will no one dissent the June Fed decision? |
+| 9 | 9.34 | 46.69 | 200 | 988 | U.S. aircraft carrier enters SOUTHCOM by March 31, 2027? |
+| 10 | 8.86 | 44.28 | 60 | 315 | Will one person dissent the April Fed decision? |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 40.00 | 200.00 | U.S. aircraft carrier enters SOUTHCOM by March 31, 2027? |
-| 2 | 28.50 | 142.50 | Will the average Ornn H100 rental price in January 2027  |
-| 3 | 20.00 | 100.00 | Chris Pratt as Star-Lord? |
-| 4 | 13.00 | 65.00 | Will no one replace Gadi Eisenkot as Israeli Minister of |
-| 5 | 10.40 | 52.00 | Will David Lisnard win the most votes in the first round |
+| 1 | 28.50 | 142.50 | Will the average Ornn H100 rental price in January 2027  |
+| 2 | 11.60 | 58.00 | Will David Lisnard win the most votes in the first round |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-29T00:07:57Z`
+- ts: `2026-12-29T05:26:20Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
