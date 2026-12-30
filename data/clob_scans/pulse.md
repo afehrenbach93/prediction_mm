@@ -1,43 +1,38 @@
-# CLOB pulse — 2026-12-29T21:46:23Z
+# CLOB pulse — 2026-12-30T04:23:59Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 233  near-zero: 17
+- Scored: 250  competed: 245  near-zero: 5
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 10.416%/day (gross)
+- Top-20 competed avg yield: 9.2759%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 17.28 | 86.38 | 100 | 176 | Will "Avengers: Doomsday" gross at least $55M on its 3rd |
-| 2 | 17.23 | 86.14 | 100 | 148 | Will "Avengers: Doomsday" gross at least $60M on its 3rd |
-| 3 | 15.31 | 76.55 | 100 | 147 | Will "Artificial" gross at least $5M on its 3rd weekend? |
-| 4 | 14.20 | 71.02 | 500 | 2968 | US x Cuba effective ceasefire continues through January  |
-| 5 | 12.84 | 64.21 | 100 | 265 | Will Renate Reinsve be nominated for Best Actress at the |
-| 6 | 12.27 | 61.37 | 100 | 288 | Will "The Angry Birds Movie 3" gross at least $7M on its |
-| 7 | 11.52 | 57.59 | 100 | 816 | Will "Avengers: Doomsday" gross at least $50M on its 3rd |
-| 8 | 10.76 | 53.79 | 100 | 314 | Will "Werwulf" gross at least $12M on its 2nd weekend? |
-| 9 | 10.47 | 52.33 | 100 | 1132 | US x Iran effective ceasefire continues through January  |
-| 10 | 10.46 | 52.32 | 100 | 225 | Will "Dune: Part Three" gross at least $25M on its 3rd w |
+| 1 | 18.56 | 92.82 | 95 | 75 | Will Aaron Rodgers sign with the New York Giants by Janu |
+| 2 | 16.76 | 83.78 | 100 | 105 | Will "Dune: Part Three" gross at least $23M on its 3rd w |
+| 3 | 12.24 | 61.18 | 74 | 107 | Will the 10-year Japanese government bond yield on the l |
+| 4 | 11.44 | 57.20 | 200 | 3432 | Pete Hegseth out as Secretary of Defense by January 31,  |
+| 5 | 10.91 | 54.53 | 119 | 563 | Will no one dissent the March Fed decision? |
+| 6 | 10.61 | 53.03 | 100 | 439 | Taylor Swift pregnant by March 31, 2027? |
+| 7 | 10.35 | 51.74 | 105 | 3499 | Will Aaron Rodgers not sign with a team by January 11, 2 |
+| 8 | 9.33 | 46.66 | 500 | 3883 | US x Cuba effective ceasefire continues through February |
+| 9 | 8.49 | 42.46 | 126 | 740 | Will the 10-year Japanese government bond yield on the l |
+| 10 | 8.06 | 40.31 | 100 | 779 | Will "Jumanji: Open World" gross at least $33M on its 2n |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 100.00 | 500.00 | US x Cuba effective ceasefire continues through February |
-| 2 | 20.00 | 100.00 | Will "Jumanji: Open World" gross at least $33M on its 2n |
-| 3 | 20.00 | 100.00 | Will "Jumanji: Open World" gross at least $36M on its 2n |
-| 4 | 20.00 | 100.00 | Will "The Angry Birds Movie 3" gross at least $7.5M on i |
-| 5 | 20.00 | 100.00 | Will "The Angry Birds Movie 3" gross at least $8M on its |
-| 6 | 20.00 | 100.00 | Will "Werwulf" gross at least $11M on its 2nd weekend? |
-| 7 | 20.00 | 100.00 | Will "Werwulf" gross at least $13M on its 2nd weekend? |
-| 8 | 20.00 | 100.00 | Will "Artificial" gross at least $6.5M on its 3rd weeken |
-| 9 | 20.00 | 100.00 | Will "Artificial" gross at least $9.5M on its 3rd weeken |
-| 10 | 20.00 | 100.00 | Will "Artificial" gross at least $8M on its 3rd weekend? |
+| 1 | 21.00 | 105.00 | Will Maria Sur win Melodifestivalen 2027? |
+| 2 | 14.20 | 71.00 | Will MrBeast's next video get at least 110 million views |
+| 3 | 13.80 | 69.00 | Will Marijanas win Eurovizija.LT 2027? |
+| 4 | 12.60 | 63.00 | Will MrBeast's next video get between 90 and 100 million |
+| 5 | 11.40 | 57.00 | Will MrBeast's next video get between 80 and 90 million  |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-29T21:46:23Z`
+- ts: `2026-12-30T04:23:59Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a
