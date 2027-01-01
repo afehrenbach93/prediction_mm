@@ -1,34 +1,35 @@
-# CLOB pulse — 2026-12-31T21:16:03Z
+# CLOB pulse — 2027-01-01T04:49:59Z
 
 - Domain: `https://clob.polymarket.com`
 - Budget: $500
 - Snapshot days on disk: 3
-- Scored: 250  competed: 249  near-zero: 1
+- Scored: 250  competed: 248  near-zero: 2
 - Pilot universe: 0 (provisional: 0)
-- Top-20 competed avg yield: 18.9997%/day (gross)
+- Top-20 competed avg yield: 22.821%/day (gross)
 
 ## Top competed
 
 | # | yield%/d | est$/d | rate | qual$ | market |
 |---|----------|--------|------|-------|--------|
-| 1 | 66.99 | 334.96 | 700 | 839 | Israel x Iran ceasefire continues through January 3, 202 |
-| 2 | 34.05 | 170.27 | 200 | 444 | Next Grok Model (4.8+) released by January 4, 2027? |
-| 3 | 31.45 | 157.26 | 450 | 1715 | Israel x Iran ceasefire continues through January 4, 202 |
-| 4 | 24.95 | 124.75 | 200 | 565 | Israel x Iran ceasefire continues through January 10, 20 |
-| 5 | 24.52 | 122.58 | 250 | 2051 | Israel x Iran ceasefire continues through January 22, 20 |
-| 6 | 22.50 | 112.49 | 350 | 2459 | Israel x Iran ceasefire continues through January 8, 202 |
-| 7 | 21.33 | 106.67 | 250 | 1795 | Israel x Iran ceasefire continues through March 31, 2027 |
-| 8 | 17.27 | 86.37 | 100 | 231 | Next Grok Model (4.8+) released by January 7, 2027? |
-| 9 | 15.41 | 77.05 | 450 | 6598 | Israel x Iran ceasefire continues through January 5, 202 |
-| 10 | 15.39 | 76.94 | 350 | 2455 | Israel x Iran ceasefire continues through January 15, 20 |
+| 1 | 37.98 | 189.89 | 1000 | 1954 | US x Iran effective ceasefire continues through January  |
+| 2 | 34.66 | 173.32 | 250 | 710 | Israel x Iran ceasefire continues through January 22, 20 |
+| 3 | 32.52 | 162.62 | 700 | 14915 | Israel x Iran ceasefire continues through January 31, 20 |
+| 4 | 28.20 | 141.02 | 250 | 227 | US x Iran effective ceasefire continues through March 31 |
+| 5 | 27.11 | 135.54 | 500 | 1493 | US x Iran effective ceasefire continues through January  |
+| 6 | 25.86 | 129.31 | 450 | 2540 | Israel x Iran ceasefire continues through January 5, 202 |
+| 7 | 25.78 | 128.91 | 200 | 1039 | Israel x Iran ceasefire continues through January 10, 20 |
+| 8 | 24.18 | 120.90 | 500 | 2084 | US x Iran effective ceasefire continues through January  |
+| 9 | 23.92 | 119.58 | 120 | 81 | AI matches human result on Epoch InnovationEval by end o |
+| 10 | 23.05 | 115.25 | 500 | 6107 | US x Cuba effective ceasefire continues through January  |
 
 ## Near-zero (excluded from pilot)
 
-| 1 | 11.39 | 56.93 | Will Banksy's “Heavy Weaponry” sell for less than £100k  |
+| 1 | 13.00 | 65.00 | Will MrBeast's next video get between 100 and 110 millio |
+| 2 | 10.00 | 50.00 | Will Anthropic (ANT) Q1 revenue be above $23B? |
 
 ## Rewards: actual vs estimated
 
-- ts: `2026-12-31T21:16:03Z`
+- ts: `2027-01-01T04:49:59Z`
 - total actual: $0
 - total estimated: $0
 - ratio: n/a

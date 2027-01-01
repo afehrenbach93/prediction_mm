@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T21:16:03Z",
+  "ts": "2027-01-01T04:49:59Z",
   "live": false,
   "total_actual": 0,
   "total_estimated": 0,
@@ -9,5 +9,5 @@
   "markets": [],
   "note": "empty until live earnings available",
   "fetch_source": "data_api",
-  "day": "2026-12-31"
+  "day": "2027-01-01"
 }
